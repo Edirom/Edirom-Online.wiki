@@ -60,6 +60,45 @@ After changing the port stop and restart eXist-db by unloading and loading the L
 
 ## Install and configure the Jetty Application Server
 
+Download your prefered package for the latest stable release from: http://download.eclipse.org/jetty/.
+
+Create the folder `/Library/Jetty` and copy the extracted content of the downloaded package to this folder.
+
+Create the user _jetty_ to run this Jetty instance the same way as in the eXist-db section above.
+
+Change ownership of the folder `/Library/Jetty` to this new user: `sudo chown -R _jetty:_jetty /Library/Jetty`.
+
+To be able to start the Jetty server on system boot, create a new LaunchDaemon plist file: `sudo nano /Library/LaunchDaemons/org.eclipse.jetty.plist`. See the complete plist file here.
+
+		<?xml version="1.0" encoding="UTF-8"?>
+		<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+		<plist version="1.0">
+			<dict>
+        		<key>Label</key>
+        		<string>org.eclipse.jetty</string>
+        		<key>WorkingDirectory</key>
+        		<string>/Library/jetty</string>
+        		<key>ProgramArguments</key>
+        			<array>
+                		<string>/user/bin/java</string>
+                		<string>-jar</string>
+                		<string>start.jar</string>
+        			</array>
+        		<key>UserName</key>
+        		<string>_jetty</string>
+        		<key>RunAtLoad</key>
+        		<true/>
+        		<key>KeepAlive</key>
+        		<false/>
+			</dict>
+		</plist>
+
+Save the plist file and verify that it is owned by _root_: `sudo chown root:wheel /Library/LaunchDaemons/org.eclipse.jetty.plist`
+
+Because this Jetty server instance will listen to the same port as eXist's build in  Jetty Server, we have to change the port here: `sudo nano /Library/jetty/start.d/http.ini`and change the value of _jetty.port_ to _8081_. For more information on this please see [Changing the Jetty Port](http://www.eclipse.org/jetty/documentation/current/quickstart-running-jetty.html#quickstart-changing-jetty-port) in the [Jetty Documentation](http://www.eclipse.org/jetty/documentation/current/).
+
+Now you can load the LauchDaemon to start this Jetty instance: `sudo launchctl load -w /Library/LaunchDaemons/org.eclipse.jetty.plist`. You shold now be able to access the server in your browser on the adress: http://[localhost or IP]:8081.
+
 ## Installing Digilib
 
 ## Installing Edirom-Online
