@@ -1,6 +1,6 @@
 # Installing components on OS X
 
-This step-by-step guide reflects the installation of the needed components on a Mac with OS X 10.9.5 Mavericks with OS X Server 3.2.2. Installation on OS X clients without the OS X Server App slightly varies when it comes to the configuration of Apache 2.
+This step-by-step guide reflects the installation of the needed components on a Mac with **OS X 10.9.5** Mavericks with **OS X Server 3.2.2**. Installation on OS X clients without the OS X Server App slightly varies when it comes to the configuration of Apache 2.
 
 ## Preparing your system
 
