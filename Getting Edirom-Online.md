@@ -1,5 +1,3 @@
-# Getting Edirom-Online
-
 You have two different options. Installing Edirom-Online as a web service on your server/computer or using it as desktop application which will be provided for download in the future.
 
 ## Edirom-Online application
