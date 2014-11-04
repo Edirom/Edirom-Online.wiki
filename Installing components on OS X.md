@@ -47,7 +47,7 @@ You can now tell your system to execute eXist-db as user _eXist_:
 
 You can test your configuration by opening _http://[localhost_or_IP]:8080_ in your browser. You should now see the eXist-db dashboard.
 
-Optional: You can change the port on which eXist-db respectively the underlying Jetty Application Server ist listening. Open `/Library(eXist/tools/jetty/etc/jetty.xml` and change the value of _jetty.port_ to the desired value in line 38:
+Optional: You can change the port on which eXist-db respectively the underlying Jetty Application Server ist listening. Open `/Library/eXist/tools/jetty/etc/jetty.xml` and change the value of _jetty.port_ to the desired value in line 38:
 		
 		<Set name="port"><SystemProperty name="jetty.port" default="8080"/></Set>
 		
