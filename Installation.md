@@ -17,12 +17,49 @@ To run Edirom-Online as a service you have to install the following components:
 
 Install eXist-db and Digilib on different ports. We use Jetty as application server for Digilib, others should work, too. You will find step-by-step guides or each platform in the following sections.
 
-### Installing the components on
+### Installing components
 
 * Linux
 
-* [Mac OS X]()
+* [Mac OS X](EOS-Components-OSX.md)
 
 * Windows
 
 ### Installing Edirom-Online
+
+#### Prerequisites
+
+Edirom Online depends heavily on the javascript framework [ExtJS](http://www.sencha.com/products/extjs/) by Sencha which is included in parts in our code base. We use ExtJS 4.2.1 in the GPL version. To configure and customize Edirom-Online you will need [Sencha Cmd](http://www.sencha.com/products/sencha-cmd/). Please download and install it from [here](http://www.sencha.com/products/sencha-cmd/download/) For more information see [Sencha Cmd documentation](http://docs.sencha.com/cmd/5.x/intro_to_cmd.html).
+
+We assume, that you have installed Secha Cmd in your home directory under ~/bin and that you have edited your PATH environmental variable as follows:
+
+* Edit or create _.profile_: `nano ~/.profile`
+
+* Insert the line: `export PATH=/Users/[YourUser]/bin/[YourSenchaDirectory]:$PATH`
+
+### Download, build and install Edirom-Online
+
+* Check out
+`git://github.com/Edirom/Edirom-Online.git Edirom-Online` to a local directory of your choice.
+
+* Prepare your edition content for Edirom-Online using Edirom-Editor.
+
+* Copy your edition content (MEI, TEI and image files) to the appropriate locations.
+
+* Open `[PathToYourEdiromDirectory]/app/Application.js`
+
+* Edit l. 61 and 62 to point to your content:
+		
+		activeEdition: 'xmldb:exist:///db/contents/[PathToYourEdition.xml]',
+		activeWork: 'edirom_work_[YourWorkID]]',
+		
+* Go to `[PathToYourEdiromDirectory]/` and build Edirom-Online by typing: `./build.sh`
+
+* After building you will find your Edirom-Online application package in `[PathToYourEdiromDirectory]/build-xar/Edirom-Online-0.1-[Date].xar`
+
+* Open your eXist-db dashboard at _http://[localhost_or_IP]:8080_, authenticate as admin and open the _Package Manager_.
+
+* Install your Edirom-Online by clicking on the blue "+"-button in the upper left corner of _Package Manager_ and uploading your Edirom-Online xar file.
+
+* When the upload is finished, you can close _Package Manager_. You will find a new application icon _"Edirom Online"_ in your eXist-db dashboard. By clicking on it, your Edirom-Online should start.
+
