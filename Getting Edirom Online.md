@@ -19,7 +19,7 @@ Install eXist-db and Digilib on different ports. We use Jetty as application ser
 
 * Linux
 
-* [Mac OS X](EOS-Components-OSX.md)
+* [Mac OS X](Installing-components-on-OS-X)
 
 * Windows
 
@@ -60,4 +60,3 @@ We assume, that you have installed Secha Cmd in your home directory under ~/bin 
 * Install your Edirom-Online by clicking on the blue "+"-button in the upper left corner of _Package Manager_ and uploading your Edirom-Online xar file.
 
 * When the upload is finished, you can close _Package Manager_. You will find a new application icon _"Edirom Online"_ in your eXist-db dashboard. By clicking on it, your Edirom-Online should start.
-
