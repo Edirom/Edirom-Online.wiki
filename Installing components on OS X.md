@@ -1,5 +1,3 @@
-# Installing components on OS X
-
 This step-by-step guide reflects the installation of the needed components on a Mac with **OS X 10.9.5** Mavericks with **OS X Server 3.2.2**. Installation on OS X clients without the OS X Server App is on most steps the same.
 
 ## Preparing your system
@@ -139,10 +137,3 @@ We will install Digilib as a web application provided by the previously installe
 You now can check your Digilib installation by opening _http://[localhost_or_IP]:8081/digilib/_. You should see a list with files and direcories. You should also be able to open _http://[loclahost_or_IP]:8081/digilib/digilib.html_, where you will see Digilib's image viewer interface and your example image file. As a third test it should be possible to directly access your image file in the browser at _http://[loclahost_or_IP]:8081/digilib/Scaler/[your_image_file]?mo=file_.
 
 You are now ready to install Edirom-Online proceeding the instructions at [Installing Edirom-Online](Installation.md#Installing-Edirom-Online).
-
-
-
-
-
-
-
