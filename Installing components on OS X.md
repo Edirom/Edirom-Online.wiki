@@ -9,7 +9,7 @@ Perform all needed system updates and install Java. Until OS X 10.9 Apple provid
 Download the installer. To install Edirom-Online on a (probably "headless") Server we take the JAR-file of the current stable release: http://sourceforge.net/projects/exist/files/Stable/.
 
 Create the directory `/Library/eXist` and install eXist-db into it by following the instructions for headless installation in the eXist-db [Documentation](http://exist-db.org/exist/apps/doc/documentation.xml) section [Advanced Installation Methods](http://exist-db.org/exist/apps/doc/advanced-installation.xml#headless). To start eXist-db at system startup automatically it is important to run the command
-`sudo /Library/eXist/tools/wrapper/bin/exist.sh install` after installation. This will create and load an LaunchDaemon named `org.eXist-db.wrapper.eXist-db.plist` in `/Library/LaunchDaemons`.
+`sudo /Library/eXist/tools/wrapper/bin/exist.sh install` after installation. This will create and load a LaunchDaemon named `org.eXist-db.wrapper.eXist-db.plist` in `/Library/LaunchDaemons`.
 
 Create a daemon user _eXist_ which will be responsible for running eXist-db. You can do this manually in the _User_ section of _System Preferences_. A more convenient possibility is to use a script provided [here](http://serverfault.com/a/532860) (see instructions there). This will create an appropriate OS X daemon user which won't appear in the list of users shown in the GUI.
 
