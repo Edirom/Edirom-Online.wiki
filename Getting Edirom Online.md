@@ -29,7 +29,7 @@ Install eXist-db and Digilib on different ports. We use Jetty as application ser
 
 Edirom Online depends heavily on the javascript framework [ExtJS](http://www.sencha.com/products/extjs/) by Sencha which is included in parts in our code base. We use ExtJS 4.2.1 in the GPL version. To configure and customize Edirom-Online you will need [Sencha Cmd](http://www.sencha.com/products/sencha-cmd/). Please download and install it from [here](http://www.sencha.com/products/sencha-cmd/download/) For more information see [Sencha Cmd documentation](http://docs.sencha.com/cmd/5.x/intro_to_cmd.html).
 
-We assume, that you have installed Secha Cmd in your home directory under ~/bin and that you have edited your PATH environmental variable as follows:
+We assume, that you have Secha Cmd installed in your home directory at ~/bin and that you have edited your PATH environmental variable as follows:
 
 * Edit or create _.profile_: `nano ~/.profile`
 
@@ -59,4 +59,4 @@ We assume, that you have installed Secha Cmd in your home directory under ~/bin 
 
 * Install your Edirom-Online by clicking on the blue "+"-button in the upper left corner of _Package Manager_ and uploading your Edirom-Online xar file.
 
-* When the upload is finished, you can close _Package Manager_. You will find a new application icon _"Edirom Online"_ in your eXist-db dashboard. By clicking on it, your Edirom-Online should start.
+* When the upload has finished, you can close _Package Manager_. You will find a new application icon _"Edirom Online"_ in your eXist-db dashboard. Clicking on it should start Edirom-Online.
