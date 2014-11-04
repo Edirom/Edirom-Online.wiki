@@ -1,4 +1,4 @@
-# Welcome to the Edirom-Online documentation
+Welcome to the Edirom-Online documentation!
 
 _Attention: Work in progress!_
 
