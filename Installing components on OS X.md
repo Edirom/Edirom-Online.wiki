@@ -19,7 +19,7 @@ You can now tell your system to execute eXist-db as user _eXist_:
 
 * Change permissions on /Library/eXist: `sudo chown -R _exist:_exist /Library/eXist`
 
-* Edit the LaunchDaemon (`sudo nano /Library/LaunchDaemons/org.eXist-db.wrapper.eXist-db.plist`) and insert the key _UserName_ and the string __exist_. The complete plist file is shown here:
+* Edit the LaunchDaemon (`sudo nano /Library/LaunchDaemons/org.eXist-db.wrapper.eXist-db.plist`) and insert the key _UserName_ and the string "_exist". The complete plist file is shown here:
 
 		<?xml version="1.0" encoding="UTF-8"?>
 		<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -45,7 +45,7 @@ You can now tell your system to execute eXist-db as user _eXist_:
 
 * Load the LaunchDaemon: `sudo launchctl load -w /Library/LaunchDaemons/org.eXist-db.wrapper.eXist-db.plist`.
 
-You can test your configuration by opening _http://[localhost_or_IP]:8080_ in your Browser. You should now see the eXist-db dashboard.
+You can test your configuration by opening _http://[localhost_or_IP]:8080_ in your browser. You should now see the eXist-db dashboard.
 
 Optional: You can change the port on which eXist-db respectively the underlying Jetty Application Server ist listening. Open `/Library(eXist/tools/jetty/etc/jetty.xml` and change the value of _jetty.port_ to the desired value in line 38:
 		
