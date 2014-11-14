@@ -9,11 +9,10 @@ In this wiki you will find information on how to deploy, use and customize Ediro
 ## Topics
 
 * [Deploying Edirom-Online as a service](Getting-Edirom-Online)
-* Installing Edirom Online as an application
+* Installing Edirom Online as a desktop application
 * [Preparing  your content for Edirom-Online](Preparing-your-content-for-Edirom-Online)
 * [Getting  your content into Edirom-Online](Getting-your-content-into-Edirom-Online)
 * Customizing Edirom-Online
-* I need some further functionality!
 
 ## Projects working with Edirom-Online
 
