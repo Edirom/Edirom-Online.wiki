@@ -1,0 +1,1 @@
+The best way to prepare content for Edirom-Online ist to use the Edirom-Editor. You can find the current version and corresponding tutorials at the Edirom project page: http://www.edirom.de
