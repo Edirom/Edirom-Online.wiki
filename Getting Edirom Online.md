@@ -8,9 +8,9 @@ The Edirom-Online application is not available, yet.
 
 To run Edirom-Online as a service you have to install the following components: 
 
-* Jetty Application Server (<http://www.eclipse.org/jetty/>), in the newest version
-* eXist-db (<http://www.exist-db.org>), in the newest version
-* Digilib (<http://digilib.sourceforge.net/>), in the newest version
+* Jetty Application Server (<http://www.eclipse.org/jetty/>), in the newest version (tested with version 9.2.3)
+* eXist-db (<http://www.exist-db.org>), in the newest version (tested with version 2.2)
+* Digilib (<http://digilib.sourceforge.net/>), in the newest version (tested with version 2.2)
 * Apache with mod_proxy (<http://httpd.apache.org/docs/current/mod/mod_proxy.html>)
 
 Install eXist-db and Digilib on different ports. We use Jetty as application server for Digilib, others should work, too. You will find step-by-step guides or each platform in the following sections.
