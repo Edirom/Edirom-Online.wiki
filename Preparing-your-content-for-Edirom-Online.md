@@ -4,7 +4,7 @@ The best way to prepare content for Edirom-Online ist to use the Edirom-Editor. 
 # Quick and easy guide
 
 Having prepared your content in Edirom-Editor, you have to export your data following these steps:
-* Mark one or more works you want to export for Edirom-Online and click on the export in the lower left section of the application window.
-* In the export dialogue choose _Edirom Online_ as target application, fill in the (optional) requested information and click _Export_. You will then be asked for a location on your computer, where Edirom-Editor should save the exported data.
+* Mark one or more works you want to export for Edirom-Online in the library view (main window) and click on the export button in the lower left section (button with the export arrow).
+* In the export dialogue choose _Edirom Online_ as target application, fill in the (optional) requested information and click _Export_. You will then be asked to specify a location on your computer where Edirom-Editor will save the exported data.
 
-Dependent on the amount of data (structure and images), the export process could last for a while. Export is finished when you see the library view of Edirom-Editor again. 
+Depending on the amount of data (structure and images), the export process could last for a while. Export is finished when you are seeing the library view of Edirom-Editor again. 
