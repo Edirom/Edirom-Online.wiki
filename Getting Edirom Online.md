@@ -35,7 +35,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 * Insert the line: `export PATH=~/[YourUser]/bin/Sencha/Cmd/4.0.4.84:$PATH`
 
-### Download, build and install Edirom-Online
+#### Download, build and install Edirom-Online
 
 * Check out
 `git://github.com/Edirom/Edirom-Online.git Edirom-Online` to a local directory of your choice.
