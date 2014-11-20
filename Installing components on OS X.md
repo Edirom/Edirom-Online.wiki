@@ -101,7 +101,7 @@ Now you can load the LauchDaemon to start this Jetty instance: `sudo launchctl l
 
 Download the latest stable release from: http://sourceforge.net/projects/digilib/files/.
 
-We will install Digilib as a web application provided by the previously installed Jetty Application Server. For  further information on intalling and configuring Digilib please see the [Digilib Documentation](http://digilib.sourceforge.net/index.html) pages. 
+We will install Digilib as a web application provided by the previously installed Jetty Application Server. For  further information on installing and configuring Digilib please see the [Digilib Documentation](http://digilib.sourceforge.net/index.html) pages. 
 
 * Stop Jetty: `sudo launchctl unload -w /Library/LaunchDaemons/org.eclipse.jetty.plist`
 
