@@ -47,7 +47,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 		activeEdition: 'xmldb:exist:///db/contents/[PathToYourEdition.xml]',
 		activeWork: 'edirom_work_[YourWorkID]',
 		
-* Go to `[PathToYourEdiromDirectory]/` and build Edirom-Online by typing: `./build.sh`
+* Go to `[PathToYourEdirom-OnlineCheckOutDirectory]/` and build Edirom-Online by typing: `./build.sh`
 
 * After building you will find your Edirom-Online application package in `[PathToYourEdiromDirectory]/build-xar/Edirom-Online-0.1-[DateAndTimeOfBuild].xar`
 
