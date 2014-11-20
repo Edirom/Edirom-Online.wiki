@@ -26,7 +26,7 @@ You can now tell your system to execute eXist-db as user _eXist_:
 		<plist version="1.0">
 			<dict>
 				<key>Label</key>
-				<string>org.tanukisoftware.wrapper.eXist-db</string>
+				<string>org.eXist-db.wrapper.eXist-db</string>
 				<key>ProgramArguments</key>
 				<array>
 					<string>/Library/eXist/tools/wrapper/bin/./exist.sh</string>
