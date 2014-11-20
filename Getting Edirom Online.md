@@ -1,9 +1,5 @@
 You have two different options. Installing Edirom-Online as a web service on your server/computer or using it as desktop application which will be provided for download in the future.
 
-## Edirom-Online application
-
-The Edirom-Online application is not available, yet.
-
 ## Edirom-Online as a service
 
 To run Edirom-Online as a service you have to install the following components: 
