@@ -40,7 +40,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 * Copy your edition content (MEI, TEI and image files) to the appropriate locations.
 
-* Open `[PathToYourEdiromDirectory]/app/Application.js`
+* Open `[PathToYourEdirom-OnlineCheckOutDirectory]/app/Application.js`
 
 * Edit l. 61 and 62 to point to your content:
 		
@@ -49,7 +49,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 		
 * Go to `[PathToYourEdirom-OnlineCheckOutDirectory]/` and build Edirom-Online by typing: `./build.sh`
 
-* After building you will find your Edirom-Online application package in `[PathToYourEdiromDirectory]/build-xar/Edirom-Online-0.1-[DateAndTimeOfBuild].xar`
+* After building you will find your Edirom-Online application package in `[PathToYourEdirom-OnlineCheckOutDirectory]/build-xar/Edirom-Online-0.1-[DateAndTimeOfBuild].xar`
 
 * Open your eXist-db dashboard at _http://[localhost_or_IP]:8080_, authenticate as admin and open the _Package Manager_.
 
