@@ -51,7 +51,7 @@ Optional: You can change the port on which eXist-db respectively the underlying 
 		
 		<Set name="port"><SystemProperty name="jetty.port" default="8080"/></Set>
 		
-See also the section [Troubleshooting – Port Conflicts](http://exist-db.org/exist/apps/doc/troubleshooting.xml#port-conflicts) in the eXist-db Documentation
+See also the section [Troubleshooting – Port Conflicts](http://exist-db.org/exist/apps/doc/troubleshooting.xml#port-conflicts) in the eXist-db Documentation.
 
 After changing the port stop and restart eXist-db by unloading and loading the LaunchDaemon.
 
@@ -93,7 +93,7 @@ To be able to start the Jetty server on system boot, create a new LaunchDaemon p
 
 Save the plist file and verify that it is owned by _root_: `sudo chown root:wheel /Library/LaunchDaemons/org.eclipse.jetty.plist`
 
-Because this Jetty server instance will listen to the same port as eXist's build in  Jetty Server, we have to change the port here: `sudo nano /Library/jetty/start.d/http.ini`and change the value of _jetty.port_ to _8081_. For more information on this please see [Changing the Jetty Port](http://www.eclipse.org/jetty/documentation/current/quickstart-running-jetty.html#quickstart-changing-jetty-port) in the [Jetty Documentation](http://www.eclipse.org/jetty/documentation/current/).
+Because this Jetty server instance will listen to the same port as eXist's build in Jetty Server, we have to change the port here: `sudo nano /Library/jetty/start.d/http.ini`and change the value of _jetty.port_ to _8081_. For more information on this please see [Changing the Jetty Port](http://www.eclipse.org/jetty/documentation/current/quickstart-running-jetty.html#quickstart-changing-jetty-port) in the [Jetty Documentation](http://www.eclipse.org/jetty/documentation/current/).
 
 Now you can load the LauchDaemon to start this Jetty instance: `sudo launchctl load -w /Library/LaunchDaemons/org.eclipse.jetty.plist`. You shold now be able to access the server in your browser on the adress: _http://[localhost_or_IP]:8081_.
 
@@ -101,7 +101,7 @@ Now you can load the LauchDaemon to start this Jetty instance: `sudo launchctl l
 
 Download the latest stable release from: http://sourceforge.net/projects/digilib/files/.
 
-We will install Digilib as a web application provided by the previously installed Jetty Application Server. For  further information on installing and configuring Digilib please see the [Digilib Documentation](http://digilib.sourceforge.net/index.html) pages. 
+We will install Digilib as a web application provided by the previously installed Jetty Application Server. For further information on installing and configuring Digilib please see the [Digilib Documentation](http://digilib.sourceforge.net/index.html) pages. 
 
 * Stop Jetty: `sudo launchctl unload -w /Library/LaunchDaemons/org.eclipse.jetty.plist`
 
