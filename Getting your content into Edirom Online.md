@@ -14,7 +14,7 @@ In this guide we use the eXist-db built-in tools to copy, configure and access e
 
 # Importing your edition's image files to Digilib
 
-Copy the exported image files to Digilib: `sudo cp [PathToYourExportedData]/images/edition-MyEdition/ [PathToYourDigilib]/webapps/contents/images-100/`.
+Copy the exported image files to Digilib: `sudo cp -R [PathToYourExportedData]/images/edition-MyEdition/ [PathToYourDigilib]/webapps/contents/images-100/`.
 
 ## Optional advanced image handling
 
