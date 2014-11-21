@@ -42,10 +42,15 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 * Open `[PathToYourEdirom-OnlineCheckOutDirectory]/app/Application.js`
 
-* Edit l. 61 and 62 to point to your content:
+* Edit l. 61 and 62 to point to your edition's content in eXist-db:
 		
-		activeEdition: 'xmldb:exist:///db/contents/[PathToYourEdition.xml]',
-		activeWork: 'edirom_work_[YourWorkID]',
+                activeEdition: 'xmldb:exist:///db/contents/[PathToYourEdition.xml]',
+                activeWork: 'edirom_work_[YourWorkID]',
+
+  Following our [instructions](Getting-your-content-into-Edirom-Online) this should be equal to:
+
+                activeEdition: 'xmldb:exist:///db/contents/edition-MyEdition.xml',
+                activeWork: 'edirom_work_[YourWorkID]',
 		
 * Go to `[PathToYourEdirom-OnlineCheckOutDirectory]/` and build Edirom-Online by typing: `./build.sh`
 
