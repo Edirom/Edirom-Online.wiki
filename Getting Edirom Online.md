@@ -45,7 +45,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 * Edit l. 61 and 62 to point to your edition's content in eXist-db:
 		
         activeEdition: 'xmldb:exist:///db/contents/[PathToYourEdition.xml]',
-        activeWork: 'edirom_work_[YourWorkID]',
+        activeWork: 'edirom_work_[WorkID]',
 
 ___
 
