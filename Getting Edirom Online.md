@@ -36,9 +36,9 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 * Check out
 `git://github.com/Edirom/Edirom-Online.git Edirom-Online` to a local directory of your choice.
 
-* Prepare your edition content for Edirom-Online using Edirom-Editor.
+* [Prepare your edition content for Edirom-Online using Edirom-Editor](Preparing-your-content-for-Edirom-Online).
 
-* Copy your edition content (MEI, TEI and image files) to the appropriate locations.
+* [Copy your edition content (MEI, TEI and image files)](Getting-your-content-into-Edirom-Online) to the appropriate locations.
 
 * Open `[PathToYourEdirom-OnlineCheckOutDirectory]/app/Application.js`
 
