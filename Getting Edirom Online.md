@@ -14,9 +14,7 @@ Install eXist-db and Digilib on different ports. We use Jetty as application ser
 ### Installing components
 
 * Linux
-
 * [Mac OS X](Installing-components-on-OS-X)
-
 * Windows
 
 ### Installing Edirom-Online
