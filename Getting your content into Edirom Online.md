@@ -14,11 +14,11 @@ In this guide we use the eXist-db built-in tools to copy, configure and access e
 
 # Importing your edition's image files to Digilib
 
-Copy the exported image files to Digilib: `sudo cp -R [PathToYourExportedData]/images/edition-MyEdition/ [PathToYourDigilib]/webapps/contents/images-100/`.
+Copy the exported image files to Digilib: `sudo cp -R [PathToYourExportedData]/images/edition-MyEdition [PathToYourDigilib]/webapps/contents/images-100/`.
 
 ## Optional advanced image handling
 
-If you have followed the instructions for ["Edirom-Online as a service"](Getting-Edirom-Online#edirom-online-as-a-service) you will have also directories named _images-50_ and _images-25_ in your Digilib _contents_ directory. These are for storing resized images (50% and 25%) of your source images which will fasten image loading in Edirom-Online. If you want use this digilib function resize the exported images with your preferred image processing application preserving (!) the directory structure and file names. Then copy these image sets to _images-50_ and _images-25_ the same way as described above. Digilib respectively Edirom-Online will than be able to find the needed images on its own. If you want further information on this please see Digilib's documentation at ["Directory layout for images"](http://digilib.sourceforge.net/image-directories.html).
+If you have followed the instructions for ["Edirom-Online as a service"](Getting-Edirom-Online#edirom-online-as-a-service) you will have also directories named _images-50_ and _images-25_ in your Digilib _contents_ directory. These are for storing resized images (50% and 25%) of your source images which will fasten image loading in Edirom-Online. If you want use this digilib function resize the exported images with your preferred image processing application preserving (!) the directory structure and file names. Then copy these image sets to _images-50_ and _images-25_ the same way as described above. Digilib respectively Edirom-Online will then be able to find the needed images on its own. If you want further information on this please see Digilib's documentation at ["Directory layout for images"](http://digilib.sourceforge.net/image-directories.html).
 
 
 
