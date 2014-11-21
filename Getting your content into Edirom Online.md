@@ -2,8 +2,6 @@
 
 This guide assumes that you have installed ["Edirom-Online as a service"](Getting-Edirom-Online) and prepared your content following the steps to get the example export data structure in ["Preparing your content for Edirom-Online"](Preparing-your-content-for-Edirom-Online).
 
-In this guide we use the eXist-db built-in tools to copy, configure and access edition data.
-
 # Importing your edition's data to eXist-db
 
 * Open eXist-db's dashboard in your browser and authenticate as admin: _http://[localhost_or_IP]:8080_
