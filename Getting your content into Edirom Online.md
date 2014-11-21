@@ -10,6 +10,6 @@ In this guide we use the eXist-db built-in tools to copy, configure and access e
 * Open _Collections_ to get access to the database contents.
 * You should see three directories: _apps_, _contents_ and _system_. If there is no _contents_ directory, create it (third button in the toolbar).
 * Go to _contents_ by double clicking on it.
-* Click on _Upload resources_ (last button in the toolbar) and then on _Upload_. Find your exported edition data and go to the there contained _contents_ directory. Choose your _edition-MyEdition.xml to be uploaded and do this again for the _sources_ and _works_ directories.
+* Click on _Upload resources_ (last button in the toolbar) and then on _Upload_. Find your exported edition data and go to the there contained _contents_ directory. Choose your _edition-MyEdition.xml_ to be uploaded and do this again for the _sources_ and _works_ directories.
 
 
