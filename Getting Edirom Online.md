@@ -31,8 +31,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 #### Download, build and install Edirom-Online
 
-* Check out
-`git://github.com/Edirom/Edirom-Online.git Edirom-Online` to a local directory of your choice.
+* Download or check out [Edirom-Online](https://github.com/Edirom/Edirom-Online.git) to a local directory of your choice.
 
 * [Prepare your edition content for Edirom-Online using Edirom-Editor](Preparing-your-content-for-Edirom-Online).
 
@@ -60,6 +59,6 @@ ___
 
 * Open your eXist-db dashboard at _http://[localhost_or_IP]:8080_, authenticate as admin and open the _Package Manager_.
 
-* Install your Edirom-Online by clicking on the blue "+"-button in the upper left corner of _Package Manager_ and uploading your Edirom-Online xar file.
+* Install your Edirom-Online by clicking on the blue "+"-button in the upper left corner of _Package Manager_ and upload your Edirom-Online xar file.
 
-* When the upload is finished close _Package Manager_. You will find a new application icon _"Edirom Online"_ in your eXist-db dashboard. By clicking on it your Edirom-Online should start in a new browser window.
+* When the upload has finished close _Package Manager_. You will find a new application icon _"Edirom Online"_ in your eXist-db dashboard. By clicking on it your Edirom-Online should start in a new browser window or tab.
