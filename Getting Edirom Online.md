@@ -31,7 +31,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 #### Download, build and install Edirom-Online
 
-* Optional: Fork Edirom-Online.
+* Optional: Fork Edirom-Online for your project and download or check out the code from there (see next step).
 
 * Download or check out [Edirom-Online](https://github.com/Edirom/Edirom-Online.git) to a local directory of your choice.
 
@@ -39,7 +39,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 * [Copy your edition content (MEI, TEI and image files)](Getting-your-content-into-Edirom-Online) to the appropriate locations.
 
-* Open `[PathToYourEdirom-OnlineCheckOutDirectory]/app/Application.js`
+* Open `[PathToYourEdirom-OnlineDirectory]/app/Application.js`
 
 * Edit l. 61 and 62 to point to your edition's content in eXist-db:
 		
@@ -55,9 +55,9 @@ Following our [instructions](Getting-your-content-into-Edirom-Online) this shoul
 
 ___
 		
-* Go to `[PathToYourEdirom-OnlineCheckOutDirectory]/` and build Edirom-Online by typing: `./build.sh`
+* Go to `[PathToYourEdirom-OnlineDirectory]/` and build Edirom-Online by typing: `./build.sh`
 
-* After building you will find your Edirom-Online application package in `[PathToYourEdirom-OnlineCheckOutDirectory]/build-xar/Edirom-Online-0.1-[DateAndTimeOfBuild].xar`
+* After building you will find your Edirom-Online application package in `[PathToYourEdirom-OnlineDirectory]/build-xar/Edirom-Online-0.1-[DateAndTimeOfBuild].xar`
 
 * Open your eXist-db dashboard at _http://[localhost_or_IP]:8080_, authenticate as admin and open the _Package Manager_.
 
