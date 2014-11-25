@@ -31,6 +31,8 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 #### Download, build and install Edirom-Online
 
+* Optional: Fork Edirom-Online.
+
 * Download or check out [Edirom-Online](https://github.com/Edirom/Edirom-Online.git) to a local directory of your choice.
 
 * [Prepare your edition content for Edirom-Online using Edirom-Editor](Preparing-your-content-for-Edirom-Online).
