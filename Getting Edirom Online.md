@@ -44,44 +44,58 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 * Open `[PathToYourEdirom-OnlineDirectory]/app/Application.js`
 
 * Edit l. 61 and 62 to point to your edition's content in eXist-db:
-		
-        activeEdition: 'xmldb:exist:///db/contents/[PathToYourEdition.xml]',
-        activeWork: 'edirom_work_[WorkID]',
+
+```XML
+activeEdition: 'xmldb:exist:///db/contents/[PathToYourEdition.xml]',
+activeWork: 'edirom_work_[WorkID]',
+```
 
 ___
 
 Following our [instructions](Getting-your-content-into-Edirom-Online) this should be equal to:
 
-        activeEdition: 'xmldb:exist:///db/contents/edition-MyEdition.xml',
-        activeWork: 'edirom_work_[WorkID]',
+```XML
+activeEdition: 'xmldb:exist:///db/contents/edition-MyEdition.xml',
+activeWork: 'edirom_work_[WorkID]',
+```
 
 ___
 
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/edirom_printPreview.xql` and change l. 18 to:
-
-        declare variable $facsBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+        
+```XQuery
+declare variable $facsBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+```
 
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getAnnotation.xql` and change l. 43 to:
 
-        declare variable $imageBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+```XQuery
+declare variable $imageBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+```
 
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getAnnotationPreviews.xql` and change l. 45 to:
 
-        declare variable $imageBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+```XQuery
+declare variable $imageBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+```
 
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getSummary.xql` and change l. 442 and l. 444 to:
 
-        then(local:getSourceSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'))
-        […]
-        then(local:getTextSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'))
+```XQuery
+then(local:getSourceSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'))
+[…]
+then(local:getTextSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'))
+```
 
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/edirom_params.xsl` and change l. 20 to:
-
-        <xsl:param name="facsBasePath">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
+```XSLT
+<xsl:param name="facsBasePath">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
+```
 
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/teiBody2HTML.xsl` and change l. 34 to:
-
-        <xsl:param name="graphicsPrefix">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
+```XSLT
+<xsl:param name="graphicsPrefix">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
+```
 
 ##### Build
 		
