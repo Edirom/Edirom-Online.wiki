@@ -41,15 +41,12 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 ##### Configure
 
-* Open `[PathToYourEdirom-OnlineDirectory]/app/Application.js`
-
-* Edit l. 61 and 62 to point to your edition's content in eXist-db:
+* Go to `[PathToYourEdirom-OnlineDirectory]/app/Application.js` and edit l. 61 and 62 to point to your edition's content in eXist-db:
 
 ```XML
 activeEdition: 'xmldb:exist:///db/contents/[PathToYourEdition.xml]',
 activeWork: 'edirom_work_[WorkID]',
 ```
-
 ___
 
 Following our [instructions](Getting-your-content-into-Edirom-Online) this should be equal to:
@@ -58,8 +55,13 @@ Following our [instructions](Getting-your-content-into-Edirom-Online) this shoul
 activeEdition: 'xmldb:exist:///db/contents/edition-MyEdition.xml',
 activeWork: 'edirom_work_[WorkID]',
 ```
-
 ___
+
+* Go to `[PathToYourEdirom-OnlineDirectory]/app/view/window/image/ImageViewer.js` and change l. 45 to:
+
+```JavaScript
+imgPrefix: 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'
+```
 
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/edirom_printPreview.xql` and change l. 18 to:
         
@@ -93,6 +95,11 @@ then(local:getTextSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digi
 ```
 
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/teiBody2HTML.xsl` and change l. 34 to:
+```XSLT
+<xsl:param name="graphicsPrefix">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
+```
+
+* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/meiP2html.xsl` and change l. 108 to:
 ```XSLT
 <xsl:param name="graphicsPrefix">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
 ```
