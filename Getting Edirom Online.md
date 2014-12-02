@@ -29,7 +29,7 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 
 * Insert the line: `export PATH=~/[YourUser]/bin/Sencha/Cmd/4.0.4.84:$PATH`
 
-#### Download, build and install Edirom-Online
+#### Download, configure, build and install Edirom-Online
 
 * Optional: Fork Edirom-Online for your project and download or check out the code from there (see next step).
 
@@ -38,6 +38,8 @@ We assume, that you have Secha Cmd installed in your home directory at ~/bin and
 * [Prepare your edition content for Edirom-Online using Edirom-Editor](Preparing-your-content-for-Edirom-Online).
 
 * [Copy your edition content (MEI, TEI and image files)](Getting-your-content-into-Edirom-Online) to the appropriate locations.
+
+##### Configure
 
 * Open `[PathToYourEdirom-OnlineDirectory]/app/Application.js`
 
@@ -54,10 +56,40 @@ Following our [instructions](Getting-your-content-into-Edirom-Online) this shoul
         activeWork: 'edirom_work_[WorkID]',
 
 ___
+
+* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/edirom_printPreview.xql` and change l. 18 to:
+
+        declare variable $facsBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+
+* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getAnnotation.xql` and change l. 43 to:
+
+        declare variable $imageBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+
+* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getAnnotationPreviews.xql` and change l. 45 to:
+
+        declare variable $imageBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+
+* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getSummary.xql` and change l. 442 and l. 444 to:
+
+        then(local:getSourceSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'))
+        […]
+        then(local:getTextSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'))
+
+* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/edirom_params.xsl` and change l. 20 to:
+
+        <xsl:param name="facsBasePath">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
+
+* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/teiBody2HTML.xsl` and change l. 34 to:
+
+        <xsl:param name="graphicsPrefix">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
+
+##### Build
 		
 * Go to `[PathToYourEdirom-OnlineDirectory]/` and build Edirom-Online by typing: `./build.sh`
 
 * After building you will find your Edirom-Online application package in `[PathToYourEdirom-OnlineDirectory]/build-xar/Edirom-Online-0.1-[DateAndTimeOfBuild].xar`
+
+##### Install
 
 * Open your eXist-db dashboard at _http://[localhost_or_IP]:8080_, authenticate as admin and open the _Package Manager_.
 
