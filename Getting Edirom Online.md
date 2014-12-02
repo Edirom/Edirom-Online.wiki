@@ -105,7 +105,7 @@ then(local:getTextSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digi
 
 ##### Install
 
-* Open your eXist-db dashboard at _http://[localhost_or_IP]:8080_, authenticate as admin and open the _Package Manager_.
+* Open your eXist-db dashboard at _http://[IP_or_DomainOfeXist-db]:8080_, authenticate as admin and open the _Package Manager_.
 
 * Install your Edirom-Online by clicking on the blue "+"-button in the upper left corner of _Package Manager_ and upload your Edirom-Online xar file.
 
