@@ -16,7 +16,7 @@ Copy the exported image files to Digilib: `sudo cp -R [PathToYourExportedData]/i
 
 You are now prepared to see your edition in Edirom-Online following [these steps](Getting-Edirom-Online#download-build-and-install-edirom-online).
 
-## Optional advanced image handling
+## Optional: Advanced image handling
 
 If you have followed the instructions for ["Edirom-Online as a service"](Getting-Edirom-Online#edirom-online-as-a-service) you will also have directories named _images-50_ and _images-25_ in your Digilib's _contents_ directory. Here you can store preresized images (50% and 25%) of your source images, which then will be respectively selected by Digilib for loading when zoom levels are changed (e.g. in the source view of Edirom-Online). This function mainly accelerates image loading processes.
 
