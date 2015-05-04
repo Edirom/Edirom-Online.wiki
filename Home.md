@@ -15,7 +15,7 @@ In this wiki you will find information on how to deploy, use and customize Ediro
 * Customizing Edirom-Online
 * [Problems and Workarounds](Problems-and-Workarounds)
 
-## Projects working with Edirom-Online
+## Projects contributing to and/or using Edirom-Online
 
 Need some practical insights? Look at these projects already using Edirom and/or Edirom-Online:
 
@@ -30,4 +30,6 @@ Need some practical insights? Look at these projects already using Edirom and/or
 	* http://www.max-reger-institut.de/de/rwa.php
 	* https://github.com/Max-Reger-Institut
 * Beethovens Werkstatt
+        * http://beethovens-werkstatt.de
 * Hoftheater Detmold
+        * http://hoftheater-detmold.de
