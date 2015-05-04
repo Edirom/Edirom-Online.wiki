@@ -32,4 +32,4 @@ Need some practical insights? Look at these projects already using Edirom and/or
 * Beethovens Werkstatt
         * http://beethovens-werkstatt.de
 * Hoftheater Detmold
-* http://hoftheater-detmold.de
+* * http://hoftheater-detmold.de
