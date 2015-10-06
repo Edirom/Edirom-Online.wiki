@@ -12,7 +12,7 @@ In this wiki you will find information on how to deploy, use and customize Ediro
 * Installing Edirom Online as a desktop application
 * [Preparing  your content for Edirom-Online](Preparing-your-content-for-Edirom-Online)
 * [Getting  your content into Edirom-Online](Getting-your-content-into-Edirom-Online)
-* Customizing Edirom-Online
+* [Customizing Edirom-Online](Customizing-Edirom-Online)
 * [Problems and Workarounds](Problems-and-Workarounds)
 
 ## Projects contributing to and/or using Edirom-Online
