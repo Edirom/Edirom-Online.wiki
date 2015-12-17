@@ -18,7 +18,7 @@ You are now prepared to see your edition in Edirom-Online following [these steps
 
 ## Optional: Advanced image handling
 
-If you have followed the instructions for ["Edirom-Online as a service"](Getting-Edirom-Online#edirom-online-as-a-service) you will also have directories named _images-50_ and _images-25_ in your Digilib's _contents_ directory. Here you can store preresized images (50% and 25%) of your source images, which then will be respectively selected by Digilib for loading when zoom levels are changed (e.g. in the source view of Edirom-Online). This function mainly accelerates image loading processes.
+If you have followed the instructions for ["Edirom-Online as a service"](Getting-Edirom-Online#edirom-online-as-a-service) you will also have directories named _images-50_ and _images-25_ in your Digilib's _contents_ directory. Here you can store already-resized images (50% and 25%) of your source images, which then will be respectively selected by Digilib for loading when zoom levels are changed (e.g. in the source view of Edirom-Online). This function mainly accelerates image loading processes.
 
 If you want to use this function resize the exported images with your preferred image processing application preserving (!) the directory structure and file names. Copy these two new image sets to _images-50_ and _images-25_ the same way as described above. Digilib respectively Edirom-Online will then be able to find the needed images on its own. If you want further information on this please see Digilib's documentation on ["Directory layout for images"](http://digilib.sourceforge.net/image-directories.html).
 
