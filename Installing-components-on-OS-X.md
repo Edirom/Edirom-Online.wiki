@@ -1,4 +1,4 @@
-This step-by-step guide reflects the installation of the needed components on a Mac running **OS X 10.9.5** Mavericks and **OS X 10.10.5** Yosemite.
+This step-by-step guide reflects the installation of the needed components on a Mac running **OS X 10.9.5** Mavericks.
 
 ## Preparing your system
 
@@ -50,8 +50,6 @@ You can test your configuration by opening _http://[IP_or_DomainOfeXist-db]:8080
 Optional: You can change the port on which eXist-db respectively the underlying Jetty Application Server ist listening. Open `/Library/eXist/tools/jetty/etc/jetty.xml` and change the value of _jetty.port_ to the desired value in line 38:
 		
 		<Set name="port"><SystemProperty name="jetty.port" default="8080"/></Set>
-		
-This has to be done when you are installing eXist-db on a machine running **OS X Server (4.x/5.x)** because eXist-db's default ports are needed by the OS X Server App.
 
 See also the section [Troubleshooting – Port Conflicts](http://exist-db.org/exist/apps/doc/troubleshooting.xml#port-conflicts) in the eXist-db Documentation.
 
