@@ -51,6 +51,8 @@ Optional: You can change the port on which eXist-db respectively the underlying 
 		
 		<Set name="port"><SystemProperty name="jetty.port" default="8080"/></Set>
 		
+This has to be done when you are installing eXist-db on a machine running **OS X Server (4.x/5.x)** because eXist-db's default ports are needed by the OS X Server App.
+
 See also the section [Troubleshooting – Port Conflicts](http://exist-db.org/exist/apps/doc/troubleshooting.xml#port-conflicts) in the eXist-db Documentation.
 
 After changing the port stop and restart eXist-db by unloading and loading the LaunchDaemon.
