@@ -1,4 +1,4 @@
-This step-by-step guide reflects the installation of the needed components on a Mac running **OS X 10.9.5** Mavericks.
+This step-by-step guide reflects the installation of the needed components on a Mac running **OS X 10.9.5** Mavericks and **OS X 10.10.5** Yosemite.
 
 ## Preparing your system
 
