@@ -26,7 +26,7 @@ A feature currently under development is adding interactivity to SVG shapes. Whe
 
 # 2.) Define overlay
 
-In order to have the overlay displayed as option in a sources's View-Menu resp. Layers-Menu a emi:annot has to be defined in the mei:notesStmt, e.g.
+In order to have the overlay displayed as option in a sources's View-Menu resp. Layers-Menu a mei:annot has to be defined in the mei:notesStmt, e.g.
 
 ```
 <notesStmt>
