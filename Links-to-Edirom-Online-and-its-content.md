@@ -29,12 +29,28 @@ In addition to the above 'link to Edirom Online' use the `uri` parameter to supp
 
 # JS
 
-## open object window in default view
-`window.parent.loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml');`
+The function handling links in Edirom Online is defined by the ```de.edirom.online.controller.LinkController``` as follows:
 
-* Ein neues Fenster in der Ansicht des Elements, das angefragt wurde (falls ihr spontan noch Element-Arten habt, die von diesem Mechanismus noch nicht unterstützt werden, sagt bitte kurz Bescheid) *
-window.parent.loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11');
+`loadLink: function(uri, cfg){ ... }`
 
+The two parameters given are:
+* **uri** any uri may be entered; nevertheless there are mechanisms for relative or absolute links and some special cases for certain 'protocols' such as 'edirom:' or 'xmldb:exist' 
+* **cfg** is an JS object containing various options for defining things such as opening a link in a new Edirom Online window or defining width of the openend window.
+
+For more details please see the below examples.
+
+## Examples
+
+### open object window in default view with default parameters
+`loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml',{});`
+
+### open target element in its default view (e.g. open a specific measure of a music source in measureBasedView)
+`loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11',{});`
+
+### open object window in default view with defined window width
+`loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml',{width:'600px'});`
+
+### To be translated
 * Ein Fenster, in dem eine Ressource bereits angezeigt wird, aktualisieren. Falls die Ressource noch nicht geöffnet ist, wird ein neues Fenster geöffnet *
 window.parent.loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11', {useExisting:true});
 
