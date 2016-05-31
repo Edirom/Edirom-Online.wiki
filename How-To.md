@@ -7,6 +7,7 @@ Work in progress!
         <name>Score</name>
     </names>
 </navigatorItem>`
+* **How could I configure content window dimensions globally?** Go to l. 
 
 # Annotations
 linking to multiple measures in annotations
