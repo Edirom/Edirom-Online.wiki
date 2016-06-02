@@ -28,7 +28,7 @@ Need some practical insights? Look at these projects already using Edirom and/or
 	* http://www.opera.adwmainz.de	
 	* https://github.com/OPERA-Editions
 * Reger-Werkausgabe
-	* http://www.max-reger-institut.de/de/rwa.php
+	* http://www.max-reger-institut.de/de/reger-werkausgabe
 	* https://github.com/Max-Reger-Institut
 * [Beethovens Werkstatt](http://beethovens-werkstatt.de)
 * [Hoftheater Detmold](http://hoftheater-detmold.de)
