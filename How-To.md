@@ -1,7 +1,7 @@
 Work in progress!
 
-# General
-* **Where can I change the branding of my Edirom Online?** Got to `[PathToYourEdirom-OnlineSourceDirectory]/app/view/desktop/TopBar.js` and edit l. 71.
+# Desktop
+* **Where can I change the branding of my Edirom Online?** Go to `[PathToYourEdirom-OnlineSourceDirectory]/app/view/desktop/TopBar.js` and edit l. 71.
 * **How are the work switch and the search button activated?** Go to `[PathToYourEdirom-OnlineSourceDirectory]/app/view/desktop/TopBar.js` and uncomment ls. 74–76. 
 
 # Content Windows
