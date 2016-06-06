@@ -2,7 +2,7 @@ Edirom Online offers the possibility to add SVG overlays to source images that c
 
 # 1.) Add SVGs to facsimile tree
 
-You have to add the SVG to be displayed as overlay of a apge to the respective mei:surface in the mei:facsimile tree, e.g.:
+You have to add the SVG to be displayed as overlay of a page to the respective mei:surface in the mei:facsimile tree, e.g.:
 
 ```
 <music>
