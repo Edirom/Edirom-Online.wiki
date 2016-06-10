@@ -1,7 +1,7 @@
 Work in progress!
 
 # Build Process
-* **How can I debug Edirom Online?** Go to `[PathToYourEdirom-OnlineSourceDirectory]/index.html` and change l. 38 to `<script src="ext/ext-debug.js"></script>`. Then use Firefox/Firebug to debug your code.
+* **How can I debug Edirom Online?** Prior to building the app go to `[PathToYourEdirom-OnlineSourceDirectory]/index.html` and change l. 38 to `<script src="ext/ext-debug.js"></script>`. Then build and upload the app and use Firefox/Firebug to debug your code.
 
 # Desktop
 * **Where can I change the branding of my Edirom Online?** Go to `[PathToYourEdirom-OnlineSourceDirectory]/app/view/desktop/TopBar.js` and edit l. 71. Then go to `[PathToYourEdirom-OnlineSourceDirectory]/packages/eoTheme/sass/var/button/Button.scss` and edit l. 225.
