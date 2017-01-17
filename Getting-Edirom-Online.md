@@ -63,46 +63,12 @@ ___
 imgPrefix: 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'
 ```
 
-* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/edirom_printPreview.xql` and change l. 18 to:
+* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/prefs/edirom-prefs.xml` and change l. 28 to:
         
-```XQuery
-declare variable $facsBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
+```XML
+<entry key="image_prefix" value="http://0.0.0.0:8081/digilib/Scaler/"/>
 ```
 
-* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getAnnotation.xql` and change l. 43 to:
-
-```XQuery
-declare variable $imageBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
-```
-
-* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getAnnotationPreviews.xql` and change l. 45 to:
-
-```XQuery
-declare variable $imageBasePath := 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/';
-```
-
-* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xql/getSummary.xql` and change l. 442 and l. 444 to:
-
-```XQuery
-then(local:getSourceSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'))
-[…]
-then(local:getTextSummary($doc, 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'))
-```
-
-* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/edirom_params.xsl` and change l. 20 to:
-```XSLT
-<xsl:param name="facsBasePath">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
-```
-
-* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/teiBody2HTML.xsl` and change l. 34 to:
-```XSLT
-<xsl:param name="graphicsPrefix">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
-```
-
-* Go to `[PathToYourEdirom-OnlineDirectory]/add/data/xslt/meiP2html.xsl` and change l. 108 to:
-```XSLT
-<xsl:param name="graphicsPrefix">http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/</xsl:param>
-```
 
 ##### Build
 		
