@@ -130,7 +130,7 @@ We will install Digilib as a web application provided by the previously installe
 		
 			<parameter name="basedir-list" value="/Library/Jetty/webapps/digilib/contents/images-100:/Library/Jetty/webapps/digilib/contents/images-50:/Library/Jetty/webapps/digilib/contents/images-25" />
 
-* Copy an example image file to the directory _images_100_.
+* Copy an example image file to the directory _images-100_.
 
 * Start Jetty: `sudo launchctl load -w /Library/LaunchDaemons/org.eclipse.jetty.plist`
 
