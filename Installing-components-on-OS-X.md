@@ -126,7 +126,7 @@ We will install Digilib as a web application provided by the previously installe
 * Edit _digilib-config.xml_ and define the parameter _basedir-list_:
 	* `sudo nano /Library/Jetty/webapps/digilib/WEB-INF/digilib-config.xml`
 	
-	* change line 19 to:
+	* change the paramaeter `basedir-list` (line 18) to:
 		
 			<parameter name="basedir-list" value="/Library/Jetty/webapps/digilib/contents/images-100:/Library/Jetty/webapps/digilib/contents/images-50:/Library/Jetty/webapps/digilib/contents/images-25" />
 
