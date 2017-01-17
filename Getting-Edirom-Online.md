@@ -66,7 +66,7 @@ imgPrefix: 'http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/'
 * Go to `[PathToYourEdirom-OnlineDirectory]/add/data/prefs/edirom-prefs.xml` and change l. 28 to:
         
 ```XML
-<entry key="image_prefix" value="http://0.0.0.0:8081/digilib/Scaler/"/>
+<entry key="image_prefix" value="http://[IP_or_DomainOfJettyDigilib]:[Port]/digilib/Scaler/"/>
 ```
 
 
