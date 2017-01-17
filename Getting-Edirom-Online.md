@@ -25,7 +25,7 @@ Edirom Online depends heavily on the javascript framework [ExtJS](http://www.sen
 
 We assume, that you have Secha Cmd installed in your home directory at ~/bin and that you have edited your PATH environmental variable as follows:
 
-* Edit or create _.profile_: `nano ~/.profile`
+* Edit or create _.profile_: `nano ~/.profile` on macOS Sierra `nano ~/.bash_profile` respectively
 
 * Insert the line: `export PATH=~/[YourUser]/bin/Sencha/Cmd/4.0.4.84:$PATH`
 
