@@ -1,5 +1,5 @@
 # Overview
-The best way to prepare content for Edirom-Online is to use the Edirom-Editor. You can find the [current version](http://www.edirom.de/EdiromEditor/releases/) and its [Documentation & Workflow](http://www.edirom.de/en/software/documentation-workflows/) description as well as video tutorials at the Edirom project page: http://www.edirom.de
+You can prepare content for _Edirom Online_ using the _Edirom Editor_. The released versions of _Edirom Editor_ can be tretrieved from https://github.com/Edirom/Edirom-Editor/releases. Its online help can be found at http://www.edirom.de/EdiromEditor/help/.
 
 # Exporting your edition's data
 
