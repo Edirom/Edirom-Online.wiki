@@ -12,13 +12,13 @@ Having prepared your content in Edirom-Editor, you have to export your data foll
 To be able to proceed with ["Getting your content into Edirom-Online"](Getting-your-content-into-Edirom-Online) please name the edition _MyEdition_, set the publisher to _Editor_ and choose the image files to be exported, too. After export you should get the following example directory structure:
 
 * contents
- ** edition-MyEdition.xml
- ** sources
+ * edition-MyEdition.xml
+ * sources
    * edirom_source_[SourceID].xml
-    * …
+   * …
  * works
    * edirom_work_[WorkID].xml
-    * …
+   * …
 * images
  * edition-MyEdition
    * edirom_source_[SourceID]
