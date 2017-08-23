@@ -27,6 +27,12 @@ In addition to the above 'link to Edirom Online' use the `uri` parameter to supp
 
 `http://localhost:8080/exist/apps/EdiromOnline/?uri=xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml`
 
+### link to Edirom Online opening multiple specified windows/objects
+
+As the above and append additional resource-links separated by `;`, e.g.:
+
+`http://localhost:8080/exist/apps/EdiromOnline/?uri=xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml;xmldb:exist:///db/apps/contents/librettoSources/freidi-librettoSource_KA-tx4.xml`
+
 # JS
 
 The function handling links in Edirom Online is defined by the ```de.edirom.online.controller.LinkController``` as follows:
