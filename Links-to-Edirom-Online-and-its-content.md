@@ -21,6 +21,10 @@ e.g.
 Depending on the domain of your deployment, the server setup, and forwards. In a standard local server environment this might be:
 `http://localhost:8080/exist/apps/EdiromOnline/`
 
+## Link to Edirom Online setting a active edition
+
+`http://localhost:8080/exist/apps/EdiromOnline?edition=[EDITION-ID]`
+
 ## link to Edirom Online opening a specified window/object
 
 In addition to the above 'link to Edirom Online' use the `uri` parameter to supply the location of the content to be displayed, e.g.:
