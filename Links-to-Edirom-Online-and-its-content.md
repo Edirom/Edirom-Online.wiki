@@ -25,6 +25,12 @@ Depending on the domain of your deployment, the server setup, and forwards. In a
 
 `http://localhost:8080/exist/apps/EdiromOnline?edition=[EDITION-ID]`
 
+## Link to Edirom Online setting a active work
+
+`http://localhost:8080/exist/apps/EdiromOnline?work=[WORK-ID]`
+
+? does this also need active edition to be set?
+
 ## link to Edirom Online opening a specified window/object
 
 In addition to the above 'link to Edirom Online' use the `uri` parameter to supply the location of the content to be displayed, e.g.:
