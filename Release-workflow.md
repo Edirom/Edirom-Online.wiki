@@ -15,8 +15,7 @@
 - `git push --follow-tags`
 - on github.com: Go to tag and klick `Release from Tag`
 - auto-generate the release description
-- upload `Edirom-Online-1.0.0-beta.[X].xar`
-- add assets
+- upload the tested `Edirom-Online-1.0.0-beta.[X].xar` (asset)
 - publish the release on Github
 - `git checkout develop`
 - `git merge --no-ff rel/1.0.0-beta.[X]` (release branch into develop)
