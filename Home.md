@@ -20,6 +20,7 @@ In this wiki you will find information on how to deploy, use and customize Ediro
 
 Need some practical insights? Look at these projects already using Edirom and/or Edirom-Online:
 
+* [Bach-Orgelwerke](https://www.breitkopf.com/bach-edirom/)
 * [Fiedellieder+](http://www.edirom.de/llb-bargheer/)
 * Freischütz Digital
 	* http://www.freischuetz-digital.de
