@@ -19,7 +19,8 @@ e.g., a page
 e.g., a measure
 `xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11`
 
-If you want to specify multiple resource just concatenate their xmldb URIs
+If you want to specify multiple resource just concatenate their xmldb URIs with `;`:
+```[xmldb-URI];[xmldb-URI]```
 
 # Links from outside Edirom Online
 
