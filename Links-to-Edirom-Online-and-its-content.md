@@ -19,6 +19,8 @@ e.g., a page
 e.g., a measure
 `xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11`
 
+If you want to specify multiple resource just concatenate their xmldb URIs
+
 # Links from outside Edirom Online
 
 ## link to Edirom Online
@@ -30,17 +32,19 @@ Depending on the domain of your deployment, the server setup, and forwards. In a
 
 `http://localhost:8080/exist/apps/EdiromOnline?edition=[EDITION-ID]`
 
-## Link to Edirom Online setting a active work
+## Link to Edirom Online setting the active work
 
 `http://localhost:8080/exist/apps/EdiromOnline?work=[WORK-ID]`
 
-? does this also need active edition to be set?
+This will automatically also set the `activeEdition`.
 
 ## link to Edirom Online opening a specified window/object
 
-In addition to the above 'link to Edirom Online' use the `uri` parameter to supply the location of the content to be displayed, e.g.:
+In addition to the above 'link to Edirom Online' use the `uri` parameter to supply a xmldb-uri ([see above](#linking-to-xml-resources-in-the-exist-database)) to the database content that should be opened in Edirom Online, e.g.:
 
 `http://localhost:8080/exist/apps/EdiromOnline/?uri=xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml`
+
+Edirom Online will open the objects in their respective default view and window size.
 
 ### link to Edirom Online opening multiple specified windows/objects
 
