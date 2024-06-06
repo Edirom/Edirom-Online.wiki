@@ -1,4 +1,6 @@
-# Links inside Edirom Online
+# Linking to XML resources in the eXist-database
+
+These xmldb-uris are generally used by Edirom Online to open contents.
 
 ## Link to source
 
