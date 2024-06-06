@@ -24,7 +24,7 @@ e.g., a measure
 Depending on the domain of your deployment, the server setup, and forwards. In a standard local server environment this might be:
 `http://localhost:8080/exist/apps/EdiromOnline/`
 
-## Link to Edirom Online setting a active edition
+## Link to Edirom Online setting the active edition
 
 `http://localhost:8080/exist/apps/EdiromOnline?edition=[EDITION-ID]`
 
