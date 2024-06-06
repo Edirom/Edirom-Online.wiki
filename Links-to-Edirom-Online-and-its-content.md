@@ -45,7 +45,7 @@ As the above and append additional resource-links separated by `;`, e.g.:
 
 # JS
 
-The function handling links in Edirom Online is defined by the ```de.edirom.online.controller.LinkController``` as follows:
+The function handling links in Edirom Online is defined by the [de.edirom.online.controller.LinkController](https://github.com/Edirom/Edirom-Online/blob/c2aface10b08b3bbaa93353c9d92f4ec27d344b9/app/controller/LinkController.js) as follows:
 
 `loadLink: function(uri, cfg){ ... }`
 
