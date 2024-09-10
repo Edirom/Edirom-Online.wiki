@@ -69,26 +69,55 @@ For more details please see the below examples.
 ## Examples
 
 ### open object window in default view with default parameters
-`loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml',{});`
+
+```js
+loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml',{});
+```
 
 ### open target element in its default view (e.g. open a specific measure of a music source in measureBasedView)
-`loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11',{});`
+
+```js
+loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11',{});
+```
 
 ### open object window in default view with defined window width
-`loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml',{width:'600px'});`
 
-### To be translated
-* Ein Fenster, in dem eine Ressource bereits angezeigt wird, aktualisieren. Falls die Ressource noch nicht geöffnet ist, wird ein neues Fenster geöffnet *
-window.parent.loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11', {useExisting:true});
+```js
+loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml',{width:'600px'});
+```
 
-* Ein Fenster, in dem eine Ressource bereits angezeigt wird, aktualisieren. Falls die Ressource nicht geöffnet ist, wird der Link ignoriert *
-window.parent.loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11', {onlyExisting:true});
+### Update a window that’s already displaying a resource
 
-* Öffnen mehrerer Ressourcen *
+1. If the resource is not open in any window a new window will be opened
+
+  ```js
+  window.parent.loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11', {useExisting:true});
+  ```
+
+2. If the resource is not open in any window, ignore the link
+
+  ```js
+  window.parent.loadLink('xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11', {onlyExisting:true});
+  ```
+
+### Open multiple resources
+
+```js
 window.parent.loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml;xmldb:exist:///db/apps/contents/musicSources/freidi-musicSource_A.xml#A_mov0_measure11');
+```
 
-* Sortieren der mit diesem Aufruf zu öffnenden Fenster nach dem Öffnen der Ressourcen (im Moment geht nur ’sortGrid’, wenn ihr auch zeilen- oder reihenweise Sortierung braucht, lasst es mich kurz wissen) *
-window.parent.loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml', {sort:’sortGrid'});
+* Additionally sort the resources after they have been opened
+  
+  (At the moment this option only supports the `sortGrid` option)
 
-* Wenn zusätzlich noch bestehende Fenster (Array der Window-Objekte) mit sortiert werden sollen (wir nutzen das bei den Anmerkungen und dem „öffne alle“-Button, um die Anmerkung selbst mit zu sortieren) *
-window.parent.loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml', {sort:’sortGrid’,sortIncludes:[win1,win2]});
+  ```js
+  window.parent.loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml', {sort:’sortGrid'});
+  ```
+
+* If at the same instance windows that are already opened (array of window-objects) should be included in the sort
+
+  This is for example being used with the "open all" Button in annotation windows to include the annotation window in the sort
+
+  ```js
+  window.parent.loadLink('xmldb:exist:///db/apps/contents/audioSources/freidi-recording_Janowski1994.xml', {sort:’sortGrid’,sortIncludes:[win1,win2]});
+```
