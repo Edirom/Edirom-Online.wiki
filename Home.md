@@ -18,7 +18,7 @@ The development of Edirom is maintained as a community effort while being strong
 * [2024-05-13_EDM](https://github.com/Edirom/Edirom-Online/wiki/2024-05-13_Edirom-Developer-Meeting) Edirom developer meeting, 13.–15.5.2024, Paderborn
 * [2024-05-08_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-05-08_Edirom-Community-Meeting)
 * [2024-04-10_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-04-10_Edirom-Community-Meeting)
-* [2024-03-06_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-03-06_Edirom-Community-Meeting)
+* [2024-03-06_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-03-06-Edirom-Community-Meeting)
 
 ### 2023
 
