@@ -8,16 +8,16 @@ The development of Edirom is maintained as a community effort while being strong
 
 ### 2024
 
-* [2024-12-04_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-12-04_Edirom-Community-Meeting)
-* [2024-11-06_EDM](https://github.com/Edirom/Edirom-Online/wiki/2024-11-06_Edirom-Developer-Meeting) Edirom developer meeting, 6./7.11.2024, Hofgeismar
-* [2024-10-09_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-10-09_Edirom-Community-Meeting)
-* [2024-09-04_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-09-04_Edirom-Community-Meeting)
-* [2024-08-07_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-08-07_Edirom-Community-Meeting)
-* [2024-07-03_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-07-03_Edirom-Community-Meeting)
-* [2024-06-05_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-06-05_Edirom-Community-Meeting)
-* [2024-05-13_EDM](https://github.com/Edirom/Edirom-Online/wiki/2024-05-13_Edirom-Developer-Meeting) Edirom developer meeting, 13.–15.5.2024, Paderborn
-* [2024-05-08_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-05-08_Edirom-Community-Meeting)
-* [2024-04-10_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-04-10_Edirom-Community-Meeting)
+* [2024-12-04_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-12-04-Edirom-Community-Meeting)
+* [2024-11-06_EDM](https://github.com/Edirom/Edirom-Online/wiki/2024-11-06-Edirom-Developer-Meeting) Edirom developer meeting, 6./7.11.2024, Hofgeismar
+* [2024-10-09_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-10-09-Edirom-Community-Meeting)
+* [2024-09-04_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-09-04-Edirom-Community-Meeting)
+* [2024-08-07_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-08-07-Edirom-Community-Meeting)
+* [2024-07-03_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-07-03-Edirom-Community-Meeting)
+* [2024-06-05_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-06-05-Edirom-Community-Meeting)
+* [2024-05-13_EDM](https://github.com/Edirom/Edirom-Online/wiki/2024-05-13-Edirom-Developer-Meeting) Edirom developer meeting, 13.–15.5.2024, Paderborn
+* [2024-05-08_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-05-08-Edirom-Community-Meeting)
+* [2024-04-10_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-04-10-Edirom-Community-Meeting)
 * [2024-03-06_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-03-06-Edirom-Community-Meeting)
 
 ### 2023
