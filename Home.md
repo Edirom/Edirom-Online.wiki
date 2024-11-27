@@ -22,6 +22,32 @@ The development of Edirom is maintained as a community effort while being strong
 
 ### 2023
 
+* [2023-05-31_EDM](https://github.com/Edirom/Edirom-Online/wiki/2023-05-31-Edirom-Developer-Meeting) Edirom developer meeting, 31.5.2023, Paderborn
+* [2023-04-12_ECM](https://github.com/Edirom/Edirom-Online/wiki/2023-04-12-Edirom-Community-Meeting)
+* [2023-03-08_ECM](https://github.com/Edirom/Edirom-Online/wiki/2023-03-08-Edirom-Community-Meeting)
+* [2023-02-15_ECM](https://github.com/Edirom/Edirom-Online/wiki/2023-02-15-Edirom-Community-Meeting)
+* [2023-02-08_ECM](https://github.com/Edirom/Edirom-Online/wiki/2023-02-08-Edirom-Community-Meeting)
+* [2023-01-11_ECM](https://github.com/Edirom/Edirom-Online/wiki/2023-01-11-Edirom-Community-Meeting)
+
+### 2022
+
+* [2022-12-14_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-12-14-Edirom-Community-Meeting)
+* [2022-11-02_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-11-02-Edirom-Community-Meeting)
+* [2022-10-19_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-10-19-Edirom-Community-Meeting)
+* [2022-10-05_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-10-05-Edirom-Community-Meeting)
+* [2022-07-27_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-07-27-Edirom-Community-Meeting)
+* [2022-06-01_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-06-01-Edirom-Community-Meeting)
+* [2022-05-12_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-05-12-Edirom-Community-Meeting)
+* [2022-05-04_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-05-04-Edirom-Community-Meeting)
+* [2022-04-06_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-04-06-Edirom-Community-Meeting)
+* [2022-03-09_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-03-09-Edirom-Community-Meeting)
+* [2022-02-09_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-02-09-Edirom-Community-Meeting)
+* [2022-01-12_ECM](https://github.com/Edirom/Edirom-Online/wiki/2022-01-12-Edirom-Community-Meeting)
+
+### 2021
+
+* [2021-12-15_ECM](https://github.com/Edirom/Edirom-Online/wiki/2021-12-15-Edirom-Community-Meeting)
+* [2021-11-17_ECM](https://github.com/Edirom/Edirom-Online/wiki/2021-11-17-Edirom-Community-Meeting)
 
 
 [Virtueller Forschungsverbund Edirom]: https://github.com/Edirom
