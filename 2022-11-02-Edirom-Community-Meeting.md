@@ -10,7 +10,7 @@ Dennis Ried, Silke Reich, Daniel Röwenstrunk, Hizkiel Alemayehu, Benjamin Bohl,
 * **Euryanthe-Font** muss dringend wieder eingebunden werden, solange SMuFL sich nicht eignet 
   * ein eigenes [Repo](https://github.com/Edirom/EuryantheFont) wird dafür angelegt, das in die Edirom eingebaut werden soll
   * Lizenz muss noch geklärt werden [#282](https://github.com/Edirom/Edirom-Online/issues/282)
-* Wie sieht es mit den [Issues](https://git.uni-paderborn.de/vife/weber-klarinettenquintett-eol-emeritus/-/issues) zum **Klarinettenquintett** aus? 
+* Wie sieht es mit den [Issues](https://git.uni-paderborn.de/wega/klarinettenquintett-edirom/issues) zum **Klarinettenquintett** aus? 
 
 ## Development
 
