@@ -6,7 +6,7 @@ Hizkiel Alemayehu, Benjamin Bohl, Dennis Ried
 
 * DeRi: Silke Reich und Tobias Bachmann wurden eingeladen und werden am Novembertreffen teilnehmen
 * Neue Issues im RWA-Fork
-* [issues](https://git.uni-paderborn.de/vife/weber-klarinettenquintett-eol-emeritus/-/issues) (Fixes) für das Klarinettenquintett
+* [issues](https://git.uni-paderborn.de/wega/klarinettenquintett-edirom) (Fixes) für das Klarinettenquintett
 * SMUFL-Font erörtert
 
 ## Development
