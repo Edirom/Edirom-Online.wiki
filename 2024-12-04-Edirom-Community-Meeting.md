@@ -1,6 +1,6 @@
 ## Participants
 
-Niko Beer, Kristin Herold, Dennis Friedl, Hizkiel Alemayehu, Silke Reich, Danieel Jettka, Daniel Röwenstrunk, Tobias Bachmann, Benjamin Bohl
+Niko Beer, Kristin Herold, Dennis Friedl, Hizkiel Alemayehu, Silke Reich, Daniel Jettka, Daniel Röwenstrunk, Tobias Bachmann, Benjamin Bohl
 
 ## Agenda
 
