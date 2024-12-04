@@ -1,5 +1,6 @@
 ## Participants
 
+Niko Beer, Kristin Herold, Dennis Friedl, Hizkiel Alemayehu, Silke Reich, Danieel Jettka, Daniel Röwenstrunk, Tobias Bachmann, Benjamin Bohl
 
 ## Agenda
 
@@ -15,6 +16,7 @@
 ## Development
 
 * focus on [v1.0.0](https://github.com/Edirom/Edirom-Online/milestone/14) release: 4 PR, 9 bug issues left
+  * we will have the help running in the v1.0.0, improvements to readme.md and also /docs took place, so other issues regarding documentation will go to next release
 
 ### Pull requests
 
@@ -23,9 +25,11 @@
 ### Issues
 
 * 9 [bugs](https://github.com/orgs/Edirom/projects/4/views/9) for v1.0.0
+  * move (non-bug) v1.0.0 to next release, but keep almost done issues for v1.0.0 @bwbohl @daniel-jettka
 
 ### Milestones
 
 ## Dates
 
+* we will meet for hopefully a v1.0.0 release-party 18.12.2024, 2pm
 * next Edirom Community Meeting: 8.1.2025, 2pm CEST
