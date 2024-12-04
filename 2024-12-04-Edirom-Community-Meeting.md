@@ -8,6 +8,7 @@
   * use issue-refs at commit-messages
   * avoid merge-commits (rebase)
   * avoid PR drafts
+  * branch protection [#473](https://github.com/Edirom/Edirom-Online/issues/473)
 
 ## Project in focus:
 
