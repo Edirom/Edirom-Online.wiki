@@ -1,6 +1,6 @@
 ## Participants
 
-
+Niko Beer, Kristin Herold, Peter Stadler, Dennis Friedl, Benjamin Bohl, Daniel Jettka, Tobias Bachmann, Hizkiel Alemayehu, Silke Reich, Daniel Röwenstrunk
 
 ## Agenda
 
@@ -16,15 +16,15 @@
 ### Pull requests
 
 * **Pull Requests**: [PRs](https://github.com/orgs/Edirom/projects/4/views/2)
-  * [PR302](https://github.com/Edirom/Edirom-Online/pull/302) auto measure label handling
-  * [PR505](https://github.com/Edirom/Edirom-Online/pull/505) getLinkTarget for MEI 5 (connected issue: [github337](https://github.com/Edirom/Edirom-Online/issues/337))
+  * [PR302](https://github.com/Edirom/Edirom-Online/pull/302) auto measure label handling --> move PR302 to next release; extract parts from it and solve with [#302](https://github.com/Edirom/Edirom-Online/issues/502) for v1.0.0 @feuerbart
+  * [PR505](https://github.com/Edirom/Edirom-Online/pull/505) getLinkTarget for MEI 5 (connected issue: [github337](https://github.com/Edirom/Edirom-Online/issues/337)) --> add inline documentation regarding MEI versions til end of week @bwbohl
   
 
 ### Issues
 
 * **BUG-issues**: [bugs](https://github.com/orgs/Edirom/projects/4/views/9) 
-    * [issue498](https://github.com/Edirom/Edirom-Online/issues/498) help: internal links are not working 
-    * [issue504](https://github.com/Edirom/Edirom-Online/issues/504) edirom is not working without cookies
+    * [issue498](https://github.com/Edirom/Edirom-Online/issues/498) help: internal links are not working --> reintroduce needed code-line til end of the week @roewenstrunk
+    * [issue504](https://github.com/Edirom/Edirom-Online/issues/504) edirom is not working without cookies --> modify function getLanguage in LanguageController.js till the end of the week @feuerbart
 
 ### Milestones
 
