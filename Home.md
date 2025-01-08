@@ -6,6 +6,10 @@ The development of Edirom is maintained as a community effort while being strong
 
 **community manager**: [obertsalome](https://github.com/obertsalome) 2021–03/2023, [DennisFriedl](https://github.com/DennisFriedl) 04/2023–02/2024, [krHERO](https://github.com/krHERO) 03/2024–
 
+### 2025
+
+* * [2025-02-12_ECM](https://github.com/Edirom/Edirom-Online/wiki/2025-02-12-Edirom-Community-Meeting)
+
 ### 2024
 
 * [2024-12-18_ECM](https://github.com/Edirom/Edirom-Online/wiki/2024-12-18-Edirom-Community-Meeting) last call prior to v1.0.0
