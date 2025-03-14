@@ -26,9 +26,6 @@ Mark Saccomano, Kristin Herold, Daniel Jettka, Daniel Röwenstrunk, Peter Stadle
 
 * separation of frontend and backend [issue 536](https://github.com/Edirom/Edirom-Online/issues/536) 
   * todo: [update](https://github.com/Edirom/Edirom-Online/issues/536#issuecomment-2694811440) branches and move to dedicated repos
-* two issues (hopefully) easy to solve --> postpone to next meeting
-  * delete printButton [#549](https://github.com/Edirom/Edirom-Online/issues/549)
-  * delete .java-version [#544](https://github.com/Edirom/Edirom-Online/issues/544)
 
 ### Pull requests
 
