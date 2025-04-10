@@ -1,5 +1,6 @@
 ## Participants
 
+Francesco Maccarini, Marc Saccomano, Dennis Friedl, Jannik Franz, Daniel Röwenstrunk, Hizkiel Alemayehu, Daniel Jettka, Kristin Herold, Nikolaos Beer, Alexander
 
 ## Agenda
 
