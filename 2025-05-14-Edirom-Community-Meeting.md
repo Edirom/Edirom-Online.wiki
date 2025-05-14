@@ -1,5 +1,6 @@
 ## Participants
 
+Dennis Ried, Francesco Maccarini, Benjamin Bohl, Niko Beer, Daniel Röwenstrunk, Daniel Jettka, Hizkiel Alemayehu, Dennis Friedl, Kristin Herold
 
 ## Agenda
 
