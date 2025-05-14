@@ -8,18 +8,10 @@ Dennis Ried, Francesco Maccarini, Benjamin Bohl, Niko Beer, Daniel Röwenstrunk,
 
 ## Development
 
-* documentation, especially user needs (not developer)
+* documentation, especially user needs (not developer) [PR564](https://github.com/Edirom/Edirom-Online/pull/564)
 * separation of frontend and backend [issue 536](https://github.com/Edirom/Edirom-Online/issues/536), [PR559](https://github.com/Edirom/Edirom-Online/pull/559)
 * API
 * collect use cases how to handle images with edirom, plus what about other tools (cartographer etc.) and handling images
-  
-### Issues
-
-*  
-
-### Pull requests
-
-* 
 
 ### Milestones
 
