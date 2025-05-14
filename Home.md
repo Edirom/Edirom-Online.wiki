@@ -8,6 +8,7 @@ The development of Edirom is maintained as a community effort while being strong
 
 ### 2025
 
+* [2025-05-14_ECM](https://github.com/Edirom/Edirom-Online/wiki/2025-05-14-Edirom-Community-Meeting)
 * [2025-04-09_ECM](https://github.com/Edirom/Edirom-Online/wiki/2025-04-09-Edirom-Community-Meeting)
 * [2025-03-12_ECM](https://github.com/Edirom/Edirom-Online/wiki/2025-03-12-Edirom-Community-Meeting)
 * [2025-02-12_ECM](https://github.com/Edirom/Edirom-Online/wiki/2025-02-12-Edirom-Community-Meeting)
