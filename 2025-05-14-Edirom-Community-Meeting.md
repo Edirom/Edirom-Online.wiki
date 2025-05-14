@@ -10,6 +10,7 @@
 * documentation, especially user needs (not developer)
 * separation of frontend and backend [issue 536](https://github.com/Edirom/Edirom-Online/issues/536) 
 * API
+* collect use cases how to handle images with edirom, plus what about other tools (cartographer etc.) and handling images
   
 ### Issues
 
