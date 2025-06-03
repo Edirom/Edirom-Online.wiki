@@ -11,6 +11,7 @@
 ## Development
 
 * [BWB] Frontend [PR78](https://github.com/Edirom/Edirom-Online-Frontend/pull/78) - loading of edition specific CSS
+* [BWB] XQuery linter
 * [API](https://github.com/Edirom/Edirom-Online-API/tree/develop) repository, swagger [editor](https://editor.swagger.io/) was quite helpful
 * on occasion of working on [issue565](https://github.com/Edirom/Edirom-Online/issues/565) "data creation: set up and describe local image preparation" collect use cases how to handle images with edirom, plus what about other tools (cartographer etc.) and handling images
 
