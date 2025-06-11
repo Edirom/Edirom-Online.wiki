@@ -25,3 +25,5 @@
 
 * next edirom community meetings
   * 2.7.2025
+  * 6.8.2025
+  * 3.9.2025
