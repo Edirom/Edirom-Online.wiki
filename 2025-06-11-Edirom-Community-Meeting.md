@@ -1,12 +1,17 @@
 ## Participants
 
-...
+Benjamin W. Bohl, Francesco Maccarini, Silke Reich, Mark Saccomano, Hizkiel Alemayehu, Daniel Jettka, Daniel Röwenstrunk, Kristin Herold
 
 ## Agenda
 
 * [BWB] organization: handle fixes or feature requests in terms of
-  * (a) where to open an issue
-  * (b) how to coordinate frontend and backend changes concerning an issue 
+  * (a) where to open an issue --> ok to open at a "wrong" place and developer can take care to move it to an appropriate place or if you are unsure where it should live
+     * developers might want to open issues to frontend and backend, but users use the Edirom-Online
+  * (b) how to coordinate frontend and backend changes concerning an issue --> talk about it in community meetings and decide
+* [Marc] where to ask (also easy) questions
+  * ask (even easy) questions in [discussion](https://github.com/Edirom/Edirom-Online/discussions), we can make it to issues (if something is missing in the code)
+  * use edirom-l
+  * we start matrix quite soon and send information via edirom-l
 
 ## Development
 
