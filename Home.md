@@ -1,6 +1,7 @@
 # Welcome to the Edirom-Online wiki!
 
-The development of Edirom is maintained as a community effort while being strongly supported and accompanied by [Virtueller Forschungsverbund Edirom] (ViFE), primarily based at [Paderborn University]. The edirom community is meeting regularly every month at the first wednesday of a month, more information will be promoted via the mailinglist [edirom-l], feel free to self subscribe to the list.
+The development of Edirom is maintained as a community effort while being strongly supported and accompanied by [Virtueller Forschungsverbund Edirom] (ViFE), primarily based at [Paderborn University]. The edirom community is meeting regularly every month at the first wednesday of a month, more information will be promoted via the mailinglist [edirom-l], feel free to self subscribe to the list. 
+We also use instant messaging with [matrix] to discuss the development of edirom, feel free to join the community also at this place.
 
 ## Edirom Community Meetings
 
@@ -63,3 +64,4 @@ The development of Edirom is maintained as a community effort while being strong
 [Virtueller Forschungsverbund Edirom]: https://github.com/Edirom
 [Paderborn University]: https://www.uni-paderborn.de/en/
 [edirom-l]: https://lists.uni-paderborn.de/mailman/listinfo/edirom-l
+[matrix]: https://matrix.to/#/#edirom-online:edirom.de
