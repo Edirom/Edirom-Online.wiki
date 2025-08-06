@@ -3,18 +3,18 @@
 
 ## Agenda
 
-* 
+* showcase (Francesco)
+* integration of web components (Silke)
+* overview of [project edirom development](https://github.com/orgs/Edirom/projects/4)
+  * planned releases for frontend and backend --> see open issues
 
 ## Development
 
-* overview of [project edirom development](https://github.com/orgs/Edirom/projects/4)
-  * planned releases for frontend and backend  
-* integration of web components, status
+* 
 
 ### Milestones
 
-* API
-* upgrade extJS
+* API updates
 * integrate web components
 
 ## Dates
