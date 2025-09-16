@@ -26,7 +26,6 @@ Silke Reich, Dennis Friedl, Francesco Maccarini, Tobias Bachmann, Daniel Röwens
 ## Dates
 
 * next edirom community meetings, 2pm 
-  * 3.9.2025
   * 1.10.2025
   * 5.11.2025
   * 3.12.2025
