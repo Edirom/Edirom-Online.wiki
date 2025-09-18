@@ -5,6 +5,7 @@
 
 * overview of [project edirom development](https://github.com/orgs/Edirom/projects/4)
   * plan content/focus of next release (IV/2025)
+* strategy for future use of eXist-db?
 
 
 ## Development
