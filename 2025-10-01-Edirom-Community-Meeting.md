@@ -10,7 +10,7 @@
 
 ## Development
 
-* 
+* dynamic annotation classification (benni) [backend:issue83](https://github.com/Edirom/Edirom-Online-Backend/pull/83) [frontend:issue87](https://github.com/Edirom/Edirom-Online-Frontend/pull/87)
 
 ### Milestones
 
