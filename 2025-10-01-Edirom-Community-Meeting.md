@@ -10,6 +10,11 @@
 
 ## Development
 
+* Live Releases:
+  * Edirom Online Backend v1.1.0: https://zenodo.org/uploads/17234727
+  * Edirom Online Frontend v1.1.0: https://zenodo.org/uploads/17234728
+  * Edirom Online v2.1.0: https://zenodo.org/uploads/17241033
+
 * dynamic annotation classification (benni) [backend:issue83](https://github.com/Edirom/Edirom-Online-Backend/pull/83) [frontend:issue87](https://github.com/Edirom/Edirom-Online-Frontend/pull/87)
   * general need regarding feature development: add sample data to EditionExample
 
