@@ -15,11 +15,18 @@
 
 * dynamic annotation classification (benni) [backend:issue83](https://github.com/Edirom/Edirom-Online-Backend/pull/83) [frontend:issue87](https://github.com/Edirom/Edirom-Online-Frontend/pull/87)
   * general need regarding feature development: add sample data to EditionExample
+  * generic way to display project-specific classification models
+
 * dynamic backend url
+  * config.json to specify backend url and make it configurable
 
 ### Milestones
 
 * integrate web components
+  * where in Edirom put configuration of web components?
+  * where put info which wc to load
+  * should they be submodules or in the EO code?
+  * what defines a web component, when should it be a js module rather than a web component?
 
 ## Dates
 
