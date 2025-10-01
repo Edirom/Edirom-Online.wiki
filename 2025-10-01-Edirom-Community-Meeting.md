@@ -6,10 +6,6 @@
 * overview of [project edirom development](https://github.com/orgs/Edirom/projects/4)
   * plan content/focus of next release (IV/2025)
 * strategy for future use of eXist-db?
-* Live Releases:
-  * Edirom Online Backend v1.1.0: https://github.com/Edirom/Edirom-Online-Backend/issues/93
-  * Edirom Online Frontend v1.1.0: https://github.com/Edirom/Edirom-Online-Frontend/issues/102
-  * Edirom Online v2.1.0: https://github.com/Edirom/Edirom-Online/issues/587
 
 
 ## Development
