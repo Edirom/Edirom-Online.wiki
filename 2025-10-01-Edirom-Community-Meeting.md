@@ -1,5 +1,6 @@
 ## Participants
 
+Silke Reich, Dennis Friedl, Francesco Maccarini, Tobias Bachmann, Daniel Röwenstrunk, Benjamin W. Bohl, Mark Saccomano, Hizkiel Alemayehu, Daniel Jettka
 
 ## Agenda
 
