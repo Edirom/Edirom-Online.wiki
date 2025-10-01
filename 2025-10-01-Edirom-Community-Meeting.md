@@ -6,6 +6,8 @@
 * overview of [project edirom development](https://github.com/orgs/Edirom/projects/4)
   * plan content/focus of next release (IV/2025)
 * strategy for future use of eXist-db?
+  * talk to TEI-publisher people?
+  * other projects too? MerMEId
 * releases of [EO v2.1.0](https://github.com/orgs/Edirom/projects/4/views/23), [frontend v1.1.0](https://github.com/orgs/Edirom/projects/4/views/17), [backend v1.1.0](https://github.com/orgs/Edirom/projects/4/views/19)
 
 
