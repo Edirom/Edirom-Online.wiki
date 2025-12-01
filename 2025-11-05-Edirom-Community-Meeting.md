@@ -4,7 +4,7 @@ Tobias Bachmann, Niko Beer, Dennis Friedl, Daniel Jettka, Francesco Maccherini, 
 
 ## Agenda
 
-* **next release** IV/2025 should happen until end of this year, have a look to open issues in [text](https://github.com/orgs/Edirom/projects/4/views/23)
+* **next release** IV/2025 should happen until end of this year, have a look to [open issues](https://github.com/orgs/Edirom/projects/4/views/23)
 
 * **Web components**
   * repo for current [edirom web components](https://github.com/Edirom/edirom-web-components)
