@@ -1,16 +1,22 @@
 ## Participants
 
+Silke Reich, Daniel Jettka, Hizkiel Alemayehu, Kristin Herold, Francesco Maccarini, Peter Stadler, Daniel Röwenstrunk
 
 ## Agenda
 
 * **next release** IV/2025 should happen until end of this year, have a look to [open issues](https://github.com/orgs/Edirom/projects/4/views/23)
   * see dates for test phase and release [issue:605](https://github.com/Edirom/Edirom-Online/issues/605)
-* **Web components**, focus of upcoming release
-  * repo for current [edirom web components](https://github.com/Edirom/edirom-web-components)
+* **Web components**, focus of upcoming release, repo for current [edirom web components](https://github.com/Edirom/edirom-web-components)
+  * Audio
+  * Verovio, [PR123](https://github.com/Edirom/Edirom-Online-Frontend/pull/123) is online
+  * Icons, [PR122](https://github.com/Edirom/Edirom-Online-Frontend/pull/123) is online
+  * Navigator
+* Peter: **Bargheer Edition** needs update, investigate which updates are needed, [Edirom-Online](https://github.com/Edirom/Bargheer-EdiromOnline), [Edition data](https://github.com/Edirom/Bargheer-Edition), current online: [Bargheer Edition](https://bargheer.edirom.de/index.html)
+  * put this topic to Klausurtagung
 
 ## Development
 
-* _add issues/PRs that need discussion here_
+* web components: small discussion regarding submodules and package manager
 
 ### Milestones
 
