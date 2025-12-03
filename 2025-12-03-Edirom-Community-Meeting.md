@@ -6,6 +6,7 @@ Silke Reich, Daniel Jettka, Hizkiel Alemayehu, Kristin Herold, Francesco Maccari
 
 * **next release** IV/2025 should happen until end of this year, have a look to [open issues](https://github.com/orgs/Edirom/projects/4/views/23)
   * see dates for test phase and release [issue:605](https://github.com/Edirom/Edirom-Online/issues/605)
+  * at all: please take care about PR reviews :)
 * **Web components**, focus of upcoming release, repo for current [edirom web components](https://github.com/Edirom/edirom-web-components)
   * Audio
   * Verovio, [PR123](https://github.com/Edirom/Edirom-Online-Frontend/pull/123) is online
