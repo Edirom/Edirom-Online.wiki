@@ -5,13 +5,13 @@
 ## Agenda
 
 * **next release** I/2026
-** CSS
-** web components
+  * CSS
+  * web components
 * update **Bargheer Edition**: [Edirom-Online](https://github.com/Edirom/Bargheer-EdiromOnline), [Edition data](https://github.com/Edirom/Bargheer-Edition), current online: [Bargheer Edition](https://bargheer.edirom.de/index.html)
 
 ## Development
 
-* web components: small discussion regarding submodules and package manager
+* 
 
 ### Milestones
 
