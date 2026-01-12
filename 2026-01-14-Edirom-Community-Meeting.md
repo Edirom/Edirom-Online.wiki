@@ -16,9 +16,9 @@
 ### Milestones
 
 * see issues for next release 
-  * EO [v2.3.0](https://github.com/Edirom/Edirom-Online/milestone/31)
-  * EO frontend [v1.3.0](https://github.com/Edirom/Edirom-Online-Frontend/milestone/6)
-  * EO backend [v1.3.0](https://github.com/Edirom/Edirom-Online-Backend/milestone/3)
+  * EO [v2.3.0](https://github.com/Edirom/Edirom-Online/milestone/32)
+  * EO frontend [v1.3.0](https://github.com/Edirom/Edirom-Online-Frontend/milestone/7)
+  * EO backend [v1.3.0](https://github.com/Edirom/Edirom-Online-Backend/milestone/6)
 
 ## Dates
 
