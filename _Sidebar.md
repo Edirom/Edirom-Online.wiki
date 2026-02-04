@@ -7,6 +7,6 @@
 * [2025-10-01_ECM](https://github.com/Edirom/Edirom-Online/wiki/2025-10-01-Edirom-Community-Meeting)
 * [2025-08-06_ECM](https://github.com/Edirom/Edirom-Online/wiki/2025-08-06-Edirom-Community-Meeting)
 
-# Community 
+# Website 
 
-* [Edirom-Projects](https://github.com/Edirom/Edirom-Online/wiki/Edirom-Projects)
+* [Edirom-Online](https://edirom-online.edirom.de/)
