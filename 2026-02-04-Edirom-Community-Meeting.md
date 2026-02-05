@@ -1,6 +1,6 @@
 ## Participants
 
-Francesco Maccarini, Tobias Bachmann, Silke Reich, Dennis Friedl. Daniel Jettka, Hizkiel Alemayehu, Peter Stadler
+Francesco Maccarini, Tobias Bachmann, Silke Reich, Dennis Friedl, Daniel Jettka, Hizkiel Alemayehu, Peter Stadler, Benjamin Bohl
 
 ## Agenda
 
