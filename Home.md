@@ -9,6 +9,7 @@ We also use instant messaging with [matrix] to discuss the development of edirom
 
 ### 2026
 
+* [2026-03-04_ECM](https://github.com/Edirom/Edirom-Online/wiki/2026-03-04-Edirom-Community-Meeting)
 * [2026-02-04_ECM](https://github.com/Edirom/Edirom-Online/wiki/2026-02-04-Edirom-Community-Meeting)
 * [2026-01-14_ECM](https://github.com/Edirom/Edirom-Online/wiki/2026-01-14-Edirom-Community-Meeting)
 
