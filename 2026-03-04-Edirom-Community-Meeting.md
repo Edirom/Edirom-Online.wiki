@@ -20,6 +20,9 @@
   * EO frontend [v1.3.0](https://github.com/Edirom/Edirom-Online-Frontend/milestone/7)
   * EO backend [v1.3.0](https://github.com/Edirom/Edirom-Online-Backend/milestone/6)
 
+### Issues
+  * @bwbohl Summary View: https://github.com/Edirom/Edirom-Online-Backend/issues/16
+
 ## Dates
 
 * [DHd2026](https://dhd2026.digitalhumanities.de/?page_id=501), Edirom-Online reloaded team will present a paper 25.2.2026, 2pm _Weiterentwicklung von Software nach Projektende: Maßnahmen zur nachhaltigen Softwareentwicklung am Beispiel Edirom Online_
