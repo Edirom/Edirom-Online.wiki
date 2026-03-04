@@ -1,6 +1,6 @@
 ## Participants
 
-
+Francesco Maccarini, Mark Saccomano, Hizkiel Alemayehu, Daniel Jettka, Kristin Herold, Peter Stadler, Dennis Friedl, Benjamin Bohl, Tobias Bachmann
 
 ## Agenda
 
