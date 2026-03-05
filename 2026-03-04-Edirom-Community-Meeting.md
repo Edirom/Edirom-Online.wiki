@@ -21,7 +21,7 @@ Francesco Maccarini, Mark Saccomano, Hizkiel Alemayehu, Daniel Jettka, Kristin H
   * EO backend [v1.3.0](https://github.com/Edirom/Edirom-Online-Backend/milestone/6)
 
 ### Issues
-  * @bwbohl Summary View: https://github.com/Edirom/Edirom-Online-Backend/issues/16
+  * @bwbohl Summary View: https://github.com/Edirom/Edirom-Online-Backend/issues/16 --> "clean and modernize code-base" as a bigger topic planned for III/2026
 
 ## Dates
 
