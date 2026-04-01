@@ -12,6 +12,7 @@
 * two projects
   * [Edirom development](https://github.com/orgs/Edirom/projects/4) for frontend, backend, API, main repo
   * [web components](https://github.com/orgs/Edirom/projects/11/views/1)
+* Sneak peak into [Edirom Controls](https://github.com/Edirom/edirom-controls)
 
 ### Milestones
 
