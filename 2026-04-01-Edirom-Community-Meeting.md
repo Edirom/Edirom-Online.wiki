@@ -1,6 +1,6 @@
 ## Participants
 
-...
+Francesco Maccarini, Silke Reich, Mark Saccomano, Daniel Jettka, Dennis Friedl, Benjamin Bohl
 
 ## Agenda
 
@@ -13,6 +13,9 @@
   * [Edirom development](https://github.com/orgs/Edirom/projects/4) for frontend, backend, API, main repo
   * [web components](https://github.com/orgs/Edirom/projects/11/views/1)
 * Sneak peak into [Edirom Controls](https://github.com/Edirom/edirom-controls)
+
+* IDEA: endpoint for returning all available endpoints in all API versions
+* EVALUATE: os.js for window web component
 
 ### Milestones
 
