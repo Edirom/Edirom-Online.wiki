@@ -1,6 +1,6 @@
 ## Participants
 
-
+Francesco Maccarini, Kristin Herold, Benjamin Bohl, Tobias Bachmann
 
 ## Agenda
 
@@ -10,7 +10,12 @@
 
 ## Development
 
-* API/endpoints: status, dependencies and priorization
+* API/endpoints: status, dependencies and priorization (FM)
+  * Roaster is used in exist-db, at the moment basic endpoints
+  * element is wrapped with a dts-wrapper
+  * tests and errors are developed in parallel for the new API
+  * document end points will prioritized until next release, the other endpoints afterwards
+  * data-driven spirit is appreciated by the community
 
 ### Milestones
 
