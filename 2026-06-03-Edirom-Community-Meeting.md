@@ -4,7 +4,7 @@
 
 ## Agenda
 
-* focus for the next release II/2026 is **API 2.0**, **Components (Window, Image Viewer) ** and **Tests** (frontend, backend and web components)
+* focus for the next release II/2026 is **API 2.0**, **Components (Window, Image Viewer)** and **Tests** (frontend, backend and web components)
   * test phase: 1.–8.7.2026
   * release: 15.7.2026
 
