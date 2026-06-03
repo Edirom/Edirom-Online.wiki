@@ -11,7 +11,7 @@
 ## Development
 
 * API/endpoints: status, dependencies and priorization (FM)
-
+* Image/window component integration: status (HA)
 
 ### Milestones
 
