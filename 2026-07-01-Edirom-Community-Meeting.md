@@ -7,6 +7,7 @@
 * focus for the next release II/2026 is **API 2.0** and **Tests** (frontend, backend and web components)
   * test phase: 1.–8.7.2026
   * release: 15.7.2026
+* preview release III/2026 will focus on reduction of dependencies and modernisation/cleanup
 
 ## Development
 
