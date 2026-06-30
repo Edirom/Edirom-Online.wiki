@@ -12,6 +12,7 @@
 ## Development
 
 * API/endpoints: status, dependencies and priorization (FM)
+* Web Component concept
 * Tests
   * backend
   * frontend
