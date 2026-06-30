@@ -28,7 +28,7 @@
 ### Issues/PRs
 
 * PR
-  * ...
+  * [225](https://github.com/Edirom/Edirom-Online-Frontend/pull/225)
 * issues
   * ...
 
