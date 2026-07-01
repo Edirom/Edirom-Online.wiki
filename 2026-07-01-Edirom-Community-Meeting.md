@@ -34,7 +34,7 @@
   * [227](https://github.com/Edirom/Edirom-Online-Frontend/pull/227)
 
 * issues
-  * ...
+  * [222](https://github.com/Edirom/Edirom-Online-Frontend/issues/222)
 
 ## Dates
 
