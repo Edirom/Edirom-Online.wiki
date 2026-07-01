@@ -30,6 +30,7 @@
 * Pull Requests
   * Frontend
     * [207](https://github.com/Edirom/Edirom-Online-Frontend/pull/207)
+    * [211](https://github.com/Edirom/Edirom-Online-Frontend/pull/211)
     * [213](https://github.com/Edirom/Edirom-Online-Frontend/pull/213)
     * [215](https://github.com/Edirom/Edirom-Online-Frontend/pull/215)
     * [225](https://github.com/Edirom/Edirom-Online-Frontend/pull/225)
