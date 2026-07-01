@@ -29,6 +29,7 @@
 
 * PR
   * [207](https://github.com/Edirom/Edirom-Online-Frontend/pull/207)
+  * [213](https://github.com/Edirom/Edirom-Online-Frontend/pull/213)
   * [225](https://github.com/Edirom/Edirom-Online-Frontend/pull/225)
   * [227](https://github.com/Edirom/Edirom-Online-Frontend/pull/227)
 
