@@ -25,16 +25,19 @@
   * EO frontend [v1.4.0](https://github.com/Edirom/Edirom-Online-Frontend/milestone/8)
   * EO backend [v1.4.0](https://github.com/Edirom/Edirom-Online-Backend/milestone/7)
 
-### Issues/PRs
+### Issues and Pull Requests
 
-* PR
-  * [207](https://github.com/Edirom/Edirom-Online-Frontend/pull/207)
-  * [213](https://github.com/Edirom/Edirom-Online-Frontend/pull/213)
-  * [225](https://github.com/Edirom/Edirom-Online-Frontend/pull/225)
-  * [227](https://github.com/Edirom/Edirom-Online-Frontend/pull/227)
+* Pull Requests
+  * Frontend
+    * [207](https://github.com/Edirom/Edirom-Online-Frontend/pull/207)
+    * [213](https://github.com/Edirom/Edirom-Online-Frontend/pull/213)
+    * [215](https://github.com/Edirom/Edirom-Online-Frontend/pull/215)
+    * [225](https://github.com/Edirom/Edirom-Online-Frontend/pull/225)
+    * [227](https://github.com/Edirom/Edirom-Online-Frontend/pull/227)
 
-* issues
-  * [222](https://github.com/Edirom/Edirom-Online-Frontend/issues/222)
+* Issues
+  * Frontend
+    * [222](https://github.com/Edirom/Edirom-Online-Frontend/issues/222)
 
 ## Dates
 
