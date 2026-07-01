@@ -1,6 +1,6 @@
 ## Participants
 
-
+Benjamin Bohl, Francesco Maccarini, Daniel Jettka, Dennis Friedl, Hizkiel Alemayehu, Tobias Bachmann, Kristin Herold
 
 ## Agenda
 
@@ -12,8 +12,8 @@
 ## Development
 
 * API/endpoints: status, dependencies and priorization (FM)
-* Web Component concept
-* Tests
+* Web Component concept --> postpone to August meeting (which logic goes to component, which one goes to the Edirom)
+* Tests were implemented
   * backend
   * frontend
   * web components (audio player)
@@ -38,7 +38,7 @@
 
 * Issues
   * Frontend
-    * [222](https://github.com/Edirom/Edirom-Online-Frontend/issues/222)
+    * [222](https://github.com/Edirom/Edirom-Online-Frontend/issues/222) --> postpone to 1.5
 
 ## Dates
 
