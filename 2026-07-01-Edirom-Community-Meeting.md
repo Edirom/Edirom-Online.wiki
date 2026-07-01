@@ -35,6 +35,7 @@ Benjamin Bohl, Francesco Maccarini, Daniel Jettka, Dennis Friedl, Hizkiel Alemay
     * [215](https://github.com/Edirom/Edirom-Online-Frontend/pull/215)
     * [225](https://github.com/Edirom/Edirom-Online-Frontend/pull/225)
     * [227](https://github.com/Edirom/Edirom-Online-Frontend/pull/227)
+    * prior to the next release III/2026, see the draft regarding windows, feedback is welcome [212](https://github.com/Edirom/Edirom-Online-Frontend/pull/212)
 
 * Issues
   * Frontend
