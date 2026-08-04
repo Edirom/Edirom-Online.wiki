@@ -29,7 +29,9 @@
 ### Issues and Pull Requests
 
 * Pull Requests
+  * [207](https://github.com/Edirom/Edirom-Online-Backend/pull/207) --> DTS document JSON repsonses. What does the comminity think of the response structure?
   * ...
+
 
 * Issues
   * Frontend
