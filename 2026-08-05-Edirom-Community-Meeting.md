@@ -1,8 +1,6 @@
-* web components to integrate:
-  * ...
-
 ## Participants
 
+Tobias Bachmann, Francesco Maccarini, Hizkiel Alemayehu, Kristin Herold
 
 ## Agenda
 * release II/2026 happened :)
@@ -16,8 +14,9 @@
 ## Development
 
 * Web Components
-  * web components to integrate: ...
-  * concept --> postponed from last meeting (which logic goes to component, which one goes to the Edirom)
+  * web components to integrate until next release: 3D web component, window-web-component, image-viewer-web-component
+* [Parent] Consolidation and Cleanup of deactivated features [issue:653](https://github.com/Edirom/Edirom-Online/issues/653) --> needs discussion in a bigger group
+
 
 ### Milestones
 
@@ -29,13 +28,10 @@
 ### Issues and Pull Requests
 
 * Pull Requests
-  * [207](https://github.com/Edirom/Edirom-Online-Backend/pull/207) --> DTS document JSON repsonses. What does the comminity think of the response structure?
-  * ...
-
+  * [207](https://github.com/Edirom/Edirom-Online-Backend/pull/207) --> DTS document JSON repsonses. What does the community think of the response structure?
 
 * Issues
-  * Frontend
-    * [222](https://github.com/Edirom/Edirom-Online-Frontend/issues/222) --> postponed from last meeting
+  * ...
 
 ## Dates
 
