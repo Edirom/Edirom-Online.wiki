@@ -28,7 +28,8 @@
 ### Issues and Pull Requests
 
 * Pull Requests
-  * ...
+  * Backend
+    * [214](https://github.com/Edirom/Edirom-Online-Backend/pull/214)
 
 * Issues
   * ...
