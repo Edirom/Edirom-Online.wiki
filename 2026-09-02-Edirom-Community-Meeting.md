@@ -9,6 +9,7 @@
     * date for PR feature requests: 07.09.2026
     * dates for test phase: 15.09.2026 - 25.09.2026
     * date for release: 28.09.2026
+* concordances with measures with same label (see question in Edirom channel)
 
 ## Development
 
