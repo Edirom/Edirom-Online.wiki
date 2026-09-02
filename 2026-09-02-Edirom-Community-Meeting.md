@@ -18,7 +18,7 @@ Benjamin Bohl, Dennis Friedl, Silke Reich, Daniel Jettka, Tobias Bachmann, Franc
 ## Development
 
 * Web Components
-  * (planned) web components to integrate until next release: 3D web component, window-web-component, image-viewer-web-component
+  * (planned) web components to integrate until next release: 3D web component, window-web-component, image-viewer-web-component, concordance navigator
 * [Parent] Consolidation and Cleanup of deactivated features [issue:653](https://github.com/Edirom/Edirom-Online/issues/653) --> needs discussion in a bigger group, community will have a look if suggested decisions from reloaded team is agreed on, thanks for this :)
 
 
@@ -34,6 +34,8 @@ Benjamin Bohl, Dennis Friedl, Silke Reich, Daniel Jettka, Tobias Bachmann, Franc
 * Pull Requests
   * Backend
     * [214](https://github.com/Edirom/Edirom-Online-Backend/pull/214) --> explained and discussed this one with the question from Agnes, DanielJ will do the review
+  * Frontend
+    * although already merged, please check if concordance navigator works properly for everyone https://github.com/Edirom/Edirom-Online-Frontend/pull/264 --> todo: take some edge cases to our test cases for the next release (edition example)
 
 * Issues
   * ...
