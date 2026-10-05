@@ -8,6 +8,7 @@
 
 * Web Components
   * (planned) web components to integrate until next release: edirom mobile
+* Plans for optional login page (PRIMUS functionalities)
 
 ### Milestones
 
