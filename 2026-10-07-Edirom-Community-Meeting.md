@@ -19,7 +19,7 @@
 ### Issues and Pull Requests
 
 * Pull Requests
-  * ...
+  * Edirom build with Cantaloupe and Cartographer: [Edirom/Edirom-Online/pull/703](https://github.com/Edirom/Edirom-Online/pull/703)
 
 * Issues
   * ...
