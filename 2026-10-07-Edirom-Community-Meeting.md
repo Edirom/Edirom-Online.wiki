@@ -2,7 +2,10 @@
 
 
 ## Agenda
-* release III/2026
+* **release III/2026**, see [#704](https://github.com/Edirom/Edirom-Online/issues/704)
+  * PR feature requests until: 1.12.2026
+  * test phase: 9.12.2026 - 15.12.2026
+  * release: 16.12.2026
 
 ## Development
 
@@ -21,6 +24,7 @@
 
 * Pull Requests
   * Edirom build with Cantaloupe and Cartographer: [Edirom/Edirom-Online/pull/703](https://github.com/Edirom/Edirom-Online/pull/703)
+  * Display the members of a concordance connection in a Navigator tab: [frontend:313](https://github.com/Edirom/Edirom-Online-Frontend/pull/313)
 
 * Issues
   * ...
