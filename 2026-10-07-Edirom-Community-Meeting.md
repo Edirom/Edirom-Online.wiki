@@ -10,8 +10,9 @@
 ## Development
 
 * Web Components
-  * (planned) web components to integrate until next release: edirom mobile
+  * (planned) web components to integrate until next release: 
 * Plans for optional login page (PRIMUS functionalities)
+* Integration of Edirom Mobile
 
 ### Milestones
 
@@ -25,6 +26,7 @@
 * Pull Requests
   * Edirom build with Cantaloupe and Cartographer: [Edirom/Edirom-Online/pull/703](https://github.com/Edirom/Edirom-Online/pull/703)
   * Display the members of a concordance connection in a Navigator tab: [frontend:313](https://github.com/Edirom/Edirom-Online-Frontend/pull/313)
+  * Integrate Edirom-Connected-Workspace: [Edirom/Edirom-Online-Frontend/pull/314](https://github.com/Edirom/Edirom-Online-Frontend/pull/314)
 
 * Issues
   * ...
