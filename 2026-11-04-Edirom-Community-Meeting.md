@@ -1,6 +1,6 @@
 ## Participants
 
-...
+Hizkiel Alemayehu, Dennis Jettka, Francesco Maccarini, Kristin Herold, Tobias Bachmann
 
 ## Agenda
 * **release III/2026**, see [#704](https://github.com/Edirom/Edirom-Online/issues/704)
@@ -15,6 +15,7 @@
     * does it close [Integration of 3D objects and 3D viewer in Edirom Online](https://edirom.de/gsoc.html)?
   * licenses of web components: MIT vs GPL (TB)
   * documentation JSDoc 
+* _Edirom Online Reloaded_ application had a design agency assignment included --> a company was chosen and will work on UX/IU and design of frontend until the end of the year
 
 ### Milestones
 
@@ -26,7 +27,7 @@
 ### Issues and Pull Requests
 
 * Pull Requests
-  * what to do with [Edirom-Online/pull/649](https://github.com/Edirom/Edirom-Online/pull/649/)
+  * what to do with [Edirom-Online/pull/649](https://github.com/Edirom/Edirom-Online/pull/649/) --> postpone, Korngold discusses internal prior to next meeting, how they do this and give insights
 
 * Issues
   * ...
