@@ -12,7 +12,7 @@ Hizkiel Alemayehu, Dennis Jettka, Francesco Maccarini, Kristin Herold, Tobias Ba
 
 * Web Components
   * new [edirom-3d-viewer](https://github.com/Edirom/edirom-3d-viewer): [issue](https://github.com/Edirom/Edirom-Online-Frontend/issues/327), [Frontend PR](https://github.com/Edirom/Edirom-Online-Frontend/pull/328), [Backend PR](https://github.com/Edirom/Edirom-Online-Backend/pull/246) (TB)
-    * does it close [Integration of 3D objects and 3D viewer in Edirom Online](https://edirom.de/gsoc.html)?
+    * does it close [Integration of 3D objects and 3D viewer in Edirom Online](https://github.com/Edirom/Edirom-Online-Frontend/issues/12)?
   * licenses of web components: MIT vs GPL (TB)
   * documentation JSDoc 
 * _Edirom Online Reloaded_ application had a design agency assignment included --> a company was chosen and will work on UX/IU and design of frontend until the end of the year
