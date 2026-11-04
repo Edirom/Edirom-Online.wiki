@@ -12,7 +12,7 @@ Hizkiel Alemayehu, Dennis Jettka, Francesco Maccarini, Kristin Herold, Tobias Ba
 
 * Web Components
   * new [edirom-3d-viewer](https://github.com/Edirom/edirom-3d-viewer): [issue](https://github.com/Edirom/Edirom-Online-Frontend/issues/327), [Frontend PR](https://github.com/Edirom/Edirom-Online-Frontend/pull/328), [Backend PR](https://github.com/Edirom/Edirom-Online-Backend/pull/246) (TB)
-    * does it close [Integration of 3D objects and 3D viewer in Edirom Online](https://github.com/Edirom/Edirom-Online-Frontend/issues/12)?
+    * does it close gsoc [Integration of 3D objects and 3D viewer in Edirom Online](https://edirom.de/gsoc.html)? --> we had a proposal last year
   * licenses of web components: MIT vs GPL (TB) --> seems, this has to be fixed in the citation file --> DanielJ will have a look 
     * Edirom Online uses GPL (historical reasons with ExtJS), but web components could also have MIT (most open possibility) 
   * documentation JSDoc --> question to do so also for community developed web component
