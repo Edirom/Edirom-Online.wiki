@@ -11,6 +11,7 @@ Francesco Maccarini, Hizkiel Alemayehu, Dennis Friedl, Benjamin Bohl, Kristin He
 ## Development
 
 * discuss current PRs
+* present purrent status of new design
 
 ### Milestones
 
