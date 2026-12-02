@@ -1,6 +1,6 @@
 ## Participants
 
-
+Francesco Maccarini, Hizkiel Alemayehu, Dennis Friedl, Benjamin Bohl, Kristin Herold
 
 ## Agenda
 * **release IV/2026**, see [#704](https://github.com/Edirom/Edirom-Online/issues/704)
@@ -10,7 +10,7 @@
 
 ## Development
 
-* 
+* discuss current PRs
 
 ### Milestones
 
