@@ -7,6 +7,10 @@ We also use instant messaging with [matrix] to discuss the development of edirom
 
 **community manager**: [obertsalome](https://github.com/obertsalome) 2021–03/2023, [DennisFriedl](https://github.com/DennisFriedl) 04/2023–02/2024, [krHERO](https://github.com/krHERO) 03/2024–
 
+### 2027
+
+* [2027-01-06_ECM](https://github.com/Edirom/Edirom-Online/wiki/2027-01-06_ECM-Edirom-Community-Meeting)
+
 ### 2026
 
 * [2026-12-02_ECM](https://github.com/Edirom/Edirom-Online/wiki/2026-12-02-Edirom-Community-Meeting)
